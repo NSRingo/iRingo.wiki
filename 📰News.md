@@ -5,7 +5,7 @@
     * 需要同时启用`定位服务`的`Geo_Services`模块配合使用。
     * 加载「Apple News」内容需`gateway.icloud.com`走代理（已包含在“预置策略组的模块”中）。
 
-## 激活方式
+## 使用说明
   * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
   1. 启用`修改地区检测为🇺🇸US` + `修改Apple Maps为🇨🇳CN` + `修改Apple News为🇺🇸US`三个模块
   2. 指定相关代理线路为🇺🇸美国或其他可用地区,或者`全局模式`
