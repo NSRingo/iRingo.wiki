@@ -9,7 +9,7 @@
     * macOS版Apple TV app不支持「体育节目」相关功能，故调用iPad版。
     * tvOS等设备，非本机运行`Loon`、`Quantumult X`、`Surge`的情况下，需要安装与代理设备相同的`CA证书`以进行MitM。
 
-## 激活方式
+## 使用说明
   * 如启用本模块后重新打开`Apple TV`未生效，可按照下列步骤激活:
     1. 打开`Apple TV`app
     2. 点击右上角头像
