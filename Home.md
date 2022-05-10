@@ -1,6 +1,5 @@
-| 🌤天气 | 📍定位服务 | 🔍Siri与搜索 | 🗺️地图 | 📺TV app | 📰News | 🌐iCloud 专用代理 |
+| [🌤天气](https://github.com/VirgilClyne/iRingo/wiki/🌤天气) | [📍定位服务](https://github.com/VirgilClyne/iRingo/wiki/📍定位服务) | [🔍Siri与搜索](https://github.com/VirgilClyne/iRingo/wiki/🔍Siri与搜索) | [🗺️地图](https://github.com/VirgilClyne/iRingo/wiki/🗺%EF%B8%8FApple-Maps) | [📺TV app](https://github.com/VirgilClyne/iRingo/wiki/📺Apple-TV) | [📰News](https://github.com/VirgilClyne/iRingo/wiki/📰Apple-News) | [🌐iCloud 专用代理](https://github.com/VirgilClyne/iRingo/wiki/🌐iCloud-专用代理) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 简介 | 简介 | 简介 | 简介 | 简介 | 简介 | 简介 |
-| 使用说明 | 使用说明 | 使用说明 | 使用说明 | 使用说明 | 使用说明 | 使用说明 |
-| 安装链接 | 安装链接 | 安装链接 | 安装链接 | 安装链接 | 安装链接 | 安装链接 |
-
+| [简介](https://github.com/VirgilClyne/iRingo/wiki/🌤天气#简介) | [简介](https://github.com/VirgilClyne/iRingo/wiki/📍定位服务#简介) | 简介 | 简介 | 简介 | [简介](https://github.com/VirgilClyne/iRingo/wiki/📰Apple-News#简介) | [简介](https://github.com/VirgilClyne/iRingo/wiki/🌐iCloud-专用代理#简介) |
+| [安装链接](https://github.com/VirgilClyne/iRingo/wiki/🌤天气#安装链接) | [安装链接](https://github.com/VirgilClyne/iRingo/wiki/📍定位服务#安装链接) | 安装链接 | 安装链接 | 安装链接 | [安装链接](https://github.com/VirgilClyne/iRingo/wiki/📰Apple-News#安装链接) | [安装链接](https://github.com/VirgilClyne/iRingo/wiki/🌐iCloud-专用代理#安装链接) |
+| [使用说明](https://github.com/VirgilClyne/iRingo/wiki/🌤天气#使用说明) | 使用说明 | 使用说明 | 使用说明 | 使用说明 | 使用说明 | [使用说明](https://github.com/VirgilClyne/iRingo/wiki/🌐iCloud-专用代理#激活方式) |
