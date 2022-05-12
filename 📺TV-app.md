@@ -42,9 +42,9 @@
 
 ## 安装链接
   * Loon:
-    * 🆕[Apple_TV.plugin](./plugin/Apple_TV.plugin?raw=true " Enable Apple TV app") 
+    * 🆕[Apple_TV.plugin](../blob/main/plugin/Apple_TV.plugin?raw=true " Enable Apple TV app") 
   * Quantumult X:
-    * 🆕[Apple_TV.qxrewrite](./qxrewrite/Apple_TV.qxrewrite?raw=true " Enable Apple TV app")
+    * 🆕[Apple_TV.qxrewrite](../blob/main/qxrewrite/Apple_TV.qxrewrite?raw=true " Enable Apple TV app")
   * Surge (Shadowrocket):
-    * 语言为简体中文(zh-Hans):🆕[Apple_TV.sgmodule](./sgmodule/Apple_TV.sgmodule?raw=true " Enable Apple TV app")
-    * 语言为英语(EN):🆕[Apple_TV_EN.sgmodule](./sgmodule/Apple_TV_EN.sgmodule?raw=true " Enable Apple TV app")
+    * 语言为简体中文(zh-Hans):🆕[Apple_TV.sgmodule](../blob/main/sgmodule/Apple_TV.sgmodule?raw=true " Enable Apple TV app")
+    * 语言为英语(EN):🆕[Apple_TV_EN.sgmodule](../blob/main/sgmodule/Apple_TV_EN.sgmodule?raw=true " Enable Apple TV app")
