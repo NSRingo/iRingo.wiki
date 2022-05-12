@@ -9,7 +9,7 @@
 * 如启用本模块后未立刻生效，可按照下列步骤激活「来自APPLE的内容\来自APPLE的建议\Siri建议」:
   * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
   1. 保持`Wi-Fi`或`有线网络`连接
-  2. 启用`Geo_Services_*.sgmodule`模块（🇨🇳CN版除外，可辅以`全局代理`确保稳定）
+  2. 启用`定位服务`模块（🇨🇳CN版除外，可辅以`全局代理`确保稳定）
   3. 开启`✈️飞行模式`
   4. 重新打开一次`地图`应用
   5. 此时应在`Surge`的`最近请求`或`Quantumult X`的`网络活动`中观察到:
@@ -17,7 +17,7 @@
      2. 激活`Siri建议`的`api.smoot.apple.com/bag`链接
   6. 执行一次Spotlight搜索，测试「来自APPLE的内容\来自APPLE的建议\Siri建议」是否正常工作
   7. 关闭`✈️飞行模式`
-  8. 关闭`Geo_Services_*.sgmodule`模块
+  8. 关闭`定位服务`模块
   9. 正常使用
   * 注:
     * 功能开启和变更，需要等待Siri搜索下一次获取下发配置文件时生效，等待时间1-12小时不等
@@ -179,7 +179,7 @@
     * Stash:
       * 1.5版:[Siri_Suggestions.stoverride](../blob/main/Archive/stoverride/Siri_Suggestions.stoverride?raw=true " Enable Siri Suggestions")
     * Clash:
-      * 规则组:[Wikipedia_for_Look_Up.yaml](./RuleSet/Wikipedia_for_Look_Up.yaml?raw=true "Wikipedia for Look Up")
+      * 规则组:[Wikipedia_for_Look_Up.yaml](../blob/main/RuleSet/Wikipedia_for_Look_Up.yaml?raw=true "Wikipedia for Look Up")
       * 此规则组只作用于启用macOS的`词典`和维基百科搜索集成(此功能独立于Siri建议，所以可由Clash激活)。
 ### V1版
   * 已归档，不再更新
@@ -197,5 +197,5 @@
       * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_TW.sgmodule?raw=true " Enable Siri Suggestions 🇹🇼TW")
       * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_JP.sgmodule?raw=true " Enable Siri Suggestions 🇯🇵JP")
       * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_US.sgmodule?raw=true " Enable Siri Suggestions 🇺🇸US")
-        * macOS用域名集:[Wikipedia_for_Look_Up.list](./RuleSet/Wikipedia_for_Look_Up.list?raw=true "Wikipedia for Look Up")
+        * macOS用域名集:[Wikipedia_for_Look_Up.list](../blob/main/RuleSet/Wikipedia_for_Look_Up.list?raw=true "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
