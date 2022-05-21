@@ -130,9 +130,6 @@
 ## 安装链接
 ### 🆕V2版
   * V2版，支持通过BoxJs面板控制具体功能，并且开启更多地区限制性功能
-    * Shadowrocket:
-      * 兼容性版本，将在Shadowrocket发布下个版本时移除
-      * 🆕:[Siri.sgmodule](../blob/main/shadowrocket/Siri.sgmodule?raw=true " iRingo for Siri & Search")
     * Loon:
       * 需要2.1.18(377)及以上版本
       * 🆕:[Siri.plugin](../blob/main/plugin/Siri.plugin?raw=true " iRingo for Siri & Search")
