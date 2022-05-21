@@ -115,14 +115,14 @@
       * 此方法可以将相关脚本及配置固化到Loon或Surge的配置文件中
       * 使用[@baranwang](https://github.com/baranwang)的[Surge模块Argument代理](https://sgmodule-argument-proxy.vercel.app/)直接生成带配置的专属模块[使用说明](https://github.com/baranwang/sgmodule-argument-proxy#readme)
       * 格式如下:
-        * 🆕V3版:
+        * 🆕V2版:
       ```
       argument=Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&Functions=flightutilities,lookup,mail,messages,news,safari,siri,spotlight,visualintelligence&Safari_Smart_History=true
       ```
     * Stash:
       * 此方法可以将相关脚本及配置固化到Stash的配置文件中
       * 格式如下:
-        * 🆕V3版:
+        * 🆕V2版:
       ```
       argument: Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&Functions=flightutilities,lookup,mail,messages,news,safari,siri,spotlight,visualintelligence&Safari_Smart_History=true
       ```
@@ -134,8 +134,7 @@
       * 需要2.1.18(377)及以上版本
       * 🆕:[Siri.plugin](../blob/main/plugin/Siri.plugin?raw=true " iRingo for Siri & Search")
     * Quantumult X:
-      * ~~需要1.0.29(656)及以上版本~~
-      * 增加兼容方案，Quantumult X商店版现在可以使用
+      * 需要1.0.29(656)及以上版本
       * 🆕:[Siri.qxrewrite](../blob/main/qxrewrite/Siri.qxrewrite?raw=true " iRingo for Siri & Search")
     * Surge (Shadowrocket):
       * 适用于iOS/iPadOS,不含macOS规则集的模块:
