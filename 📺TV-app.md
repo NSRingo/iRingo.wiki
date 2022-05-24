@@ -54,9 +54,11 @@
 ### V1版
   * 已归档，不再更新
   * Loon:
-    * [Apple_TV.plugin](../blob/main/plugin/Apple_TV.plugin?raw=true " Enable Apple TV app") 
+    * [Apple_TV.plugin](../blob/main/Archive/plugin/Apple_TV.plugin?raw=true " Enable Apple TV app") 
   * Quantumult X:
-    * [Apple_TV.qxrewrite](../blob/main/qxrewrite/Apple_TV.qxrewrite?raw=true " Enable Apple TV app")
+    * [Apple_TV.qxrewrite](../blob/main/Archive/qxrewrite/Apple_TV.qxrewrite?raw=true " Enable Apple TV app")
   * Surge (Shadowrocket):
-    * 语言为简体中文(zh-Hans):[Apple_TV.sgmodule](../blob/main/sgmodule/Apple_TV.sgmodule?raw=true " Enable Apple TV app")
-    * 语言为英语(EN):[Apple_TV_EN.sgmodule](../blob/main/sgmodule/Apple_TV_EN.sgmodule?raw=true " Enable Apple TV app")
+    * 语言为简体中文(zh-Hans):[Apple_TV.sgmodule](../blob/main/Archive/sgmodule/Apple_TV.sgmodule?raw=true " Enable Apple TV app")
+    * 语言为英语(EN):[Apple_TV_EN.sgmodule](../blob/main/Archive/sgmodule/Apple_TV_EN.sgmodule?raw=true " Enable Apple TV app")
+  * Stash:
+    * [Apple_TV.stoverride](../blob/main/Archive/stoverride/Apple_TV.stoverride?raw=true " Enable Apple TV app")
