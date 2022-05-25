@@ -8,9 +8,9 @@
     * Surge (Shadowrocket): [boxjs.rewrite.surge.sgmodule](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
     * Stash: [boxjs.rewrite.stash.stoverride](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "BoxJs")
 
-# 本项目订阅导入链接
-  * 🆕一键订阅(安装BoxJs后点击)
+# 订阅链接
+  * 方法一: 🆕一键订阅(推荐，安装BoxJs后点击)
     * [ iRingo](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fblob%2Fmain%2Fbox%2FiRingo.boxjs.json%3Fraw%3Dtrue " iRingo")
-  * 复制粘贴导入(安装BoxJs后导入)
+  * 方法二: 复制粘贴导入(传统，安装BoxJs后导入)
     * 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`复制粘贴添加本项目订阅链接
     * [iRingo.boxjs.json](../blob/main/box/iRingo.boxjs.json?raw=true " iRingo")
