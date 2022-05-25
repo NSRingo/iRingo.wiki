@@ -75,28 +75,6 @@
     - [x] 新闻
     - [ ] Twitter集成 (官方功能列表中有此功能，有知道解决方法或成因的请联系我)
 
-## 已知「Siri建议」服务器列表
-* 可通过Surge的`工具`-`最近请求`或`请求查看器`或`Quantumult X`的`网络活动`查看最近的*.smoot.apple.com前缀判断当前服务器   
-
-|  域名前缀  | 对应地区 | MitM |
-|   :-:   |   :-:   |   :-:   |
-|api|未知|有效|
-|api-aka|未知|有效|
-|api-glb|未知|有效|
-|api-glb-apne|亚太东北|有效|
-|api-glb-apse|亚太东南|有效|
-|api-glb-usw|西美|有效|
-|api-glb-euc|中欧|有效|
-|api-glb-euw|西欧|有效|
-|api-glb-nyc|纽约|未知|
-|api-glb-ash|Nashua(US)|未知|
-|api-glb-sjc|圣何塞|未知|
-|api-glb-ams|阿姆斯特丹|未知|
-|api-glb-fra|法兰克福|未知|
-|api-glb-man|曼彻斯特|未知|
-|api-glb-jnb|约翰内斯堡|未知|
-|api-chi|芝加哥|未知|
-
 ## 配置方法
   * 方法1: 直接使用
     * 默认开启所有功能，地区设置为🇹🇼TW台湾，语言自动跟随系统语言。
@@ -187,3 +165,25 @@
       * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_US.sgmodule?raw=true " Enable Siri Suggestions 🇺🇸US")
         * macOS用域名集:[Wikipedia_for_Look_Up.list](../blob/main/RuleSet/Wikipedia_for_Look_Up.list?raw=true "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
+
+## 已知「Siri建议」服务器列表
+* 可通过Surge的`工具`-`最近请求`或`请求查看器`或`Quantumult X`的`网络活动`查看最近的*.smoot.apple.com前缀判断当前服务器   
+
+|  域名前缀  | 对应地区 | MitM |
+|   :-:   |   :-:   |   :-:   |
+|api|未知|有效|
+|api-aka|未知|有效|
+|api-glb|未知|有效|
+|api-glb-apne|亚太东北|有效|
+|api-glb-apse|亚太东南|有效|
+|api-glb-usw|西美|有效|
+|api-glb-euc|中欧|有效|
+|api-glb-euw|西欧|有效|
+|api-glb-nyc|纽约|未知|
+|api-glb-ash|Nashua(US)|未知|
+|api-glb-sjc|圣何塞|未知|
+|api-glb-ams|阿姆斯特丹|未知|
+|api-glb-fra|法兰克福|未知|
+|api-glb-man|曼彻斯特|未知|
+|api-glb-jnb|约翰内斯堡|未知|
+|api-chi|芝加哥|未知|
