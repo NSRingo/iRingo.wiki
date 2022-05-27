@@ -62,3 +62,20 @@
     * 语言为英语(EN):[Apple_TV_EN.sgmodule](../blob/main/Archive/sgmodule/Apple_TV_EN.sgmodule?raw=true " Enable Apple TV app")
   * Stash:
     * [Apple_TV.stoverride](../blob/main/Archive/stoverride/Apple_TV.stoverride?raw=true " Enable Apple TV app")
+
+## 更新日志
+
+## 更新日志
+  * v2.1.0
+    * 优化与修复
+      1. 
+
+  * v2.0.0
+    * 更新功能
+      1. 新增BoxJs面板支持，可以精确控制`TV app`功能
+      2. 增加开启
+      3. 增加开启
+      4. 其他新增设置项，详见BoxJs设置面板
+    * 优化与修复
+      1. 采用全新的环境变量设置(setENV)功能
+      2. 支持全新的argument配置方法
