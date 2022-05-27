@@ -3,10 +3,8 @@
 
   * 注:
     * 🇨🇳CN区账号无效
-    * 使用Apple_TV模块时如账号所在地区不提供简体中文(zh-Hans)元数据，将按照账号所在区提供的语言回退
-    * 「体育节目」及「儿童」直接调用US地区页面及功能
-    * macOS版Apple TV app不支持第三方流媒体平台关联及媒体库调用及播放记录同步，故调用iPad版，关联操作请在iOS/iPadOS/tvOS设备上完成。
-    * macOS版Apple TV app不支持「体育节目」相关功能，故调用iPad版。
+    * macOS版`TV app`不支持第三方流媒体平台关联及媒体库调用及播放记录同步，故调用iPad版，关联操作请在iOS/iPadOS/tvOS设备上完成。
+    * macOS版`TV app`不支持「体育节目」相关功能，故调用iPad版。
     * tvOS等设备，非本机运行`Loon`、`Surge`的情况下，需要安装与代理设备相同的`CA证书`以进行MitM。
 
 ## 使用说明
