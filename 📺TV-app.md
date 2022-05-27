@@ -7,7 +7,7 @@
     * 「体育节目」及「儿童」直接调用US地区页面及功能
     * macOS版Apple TV app不支持第三方流媒体平台关联及媒体库调用及播放记录同步，故调用iPad版，关联操作请在iOS/iPadOS/tvOS设备上完成。
     * macOS版Apple TV app不支持「体育节目」相关功能，故调用iPad版。
-    * tvOS等设备，非本机运行`Loon`、`Quantumult X`、`Surge`的情况下，需要安装与代理设备相同的`CA证书`以进行MitM。
+    * tvOS等设备，非本机运行`Loon`、`Surge`的情况下，需要安装与代理设备相同的`CA证书`以进行MitM。
 
 ## 使用说明
   * 如启用本模块后重新打开`Apple TV`未生效，可按照下列步骤激活:
