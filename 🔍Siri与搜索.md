@@ -91,30 +91,33 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
 ```
 
 ## 安装链接
+
 ### 🆕V2版
-  * V2版，支持通过BoxJs面板控制具体功能，并且开启更多地区限制性功能
-    * Loon:
-      * 需要2.1.18(377)及以上版本
-      * 🆕:[Siri.plugin](../blob/main/plugin/Siri.plugin?raw=true " iRingo for Siri & Search")
-    * Quantumult X:
-      * 需要1.0.29(656)及以上版本
-      * 🆕:[Siri.qxrewrite](../blob/main/qxrewrite/Siri.qxrewrite?raw=true " iRingo for Siri & Search")
-    * Surge (Shadowrocket):
-      * 适用于iOS/iPadOS,不含macOS规则集的模块:
-      * 🆕:[Siri.sgmodule](../blob/main/sgmodule/Siri.sgmodule?raw=true " iRingo for Siri & Search")
+  * V2版，支持通过BoxJs面板控制具体功能，并且开启更多地区限制性功能，随数据挖掘工作进展，未来会增加更多功能
+  * Loon:
+    * 需要2.1.18(377)及以上版本
+    * 🆕点击一键安装: [Siri.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/Siri.plugin " iRingo for Siri & Search") 
+    * `插件`链接: [Siri.plugin](../blob/main/plugin/Siri.plugin?raw=true " iRingo for Siri & Search")
+  * Quantumult X:
+    * 需要1.0.29(656)及以上版本
+    * 🆕点击一键安装: [Siri.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%0A%20%20%20%20%22rewrite_remote%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%2C%20tag%3D%EF%A3%BF%20iRingo%20for%20Siri%20Search%22%0A%20%20%20%20%5D%0A%7D " iRingo for Siri & Search")
+    * `重写`链接: [Siri.qxrewrite](../blob/main/qxrewrite/Siri.qxrewrite?raw=true " iRingo for Siri & Search")
+  * Surge(Shadowrocket):
+    * 🆕点击一键安装(Shadowrocket): [Siri.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/Siri.sgmodule " iRingo for Siri & Search")
+    * `模块`链接: [Siri.sgmodule](../blob/main/sgmodule/Siri.sgmodule?raw=true " iRingo for Siri & Search")
         * macOS用域名集:[Wikipedia_for_Look_Up.list](../blob/main/RuleSet/Wikipedia_for_Look_Up.list?raw=true "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
-      * macOS/iOS通用模块:
+    * macOS/iOS通用模块:
       * 🆕针对策略组为`PROXY`的模块:[Siri_for_Uppercase_PROXY.sgmodule](../blob/main/sgmodule/Siri_for_Uppercase_PROXY.sgmodule?raw=true " iRingo for Siri & Search")
       * 🆕针对策略组为`Proxy`的模块:[Siri_for_Proxy.sgmodule](../blob/main/sgmodule/Siri_for_Proxy.sgmodule?raw=true " iRingo for Siri & Search") 
       * 🆕针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri_for_DivineEngine.sgmodule](../blob/main/sgmodule/Siri_for_DivineEngine.sgmodule?raw=true " iRingo for Siri & Search") 
       * 🆕针对策略组为`Apple`的模块:[Siri_for_Apple.sgmodule](../blob/main/sgmodule/Siri_for_Apple.sgmodule?raw=true " iRingo for Siri & Search") 
       * 🆕针对策略组为`🍎Apple`的模块:[Siri_for_Apple_icon.sgmodule](../blob/main/sgmodule/Siri_for_Apple_icon.sgmodule?raw=true " iRingo for Siri & Search")
       * 🆕针对策略组为`🍎 Apple`的模块(如:Surgio):[Siri_for_Surgio.sgmodule](../blob/main/sgmodule/Siri_for_Surgio.sgmodule?raw=true " iRingo for Siri & Search")
-      * 🆕针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri_for_ACL4SSR.sgmodule](../blob/main/sgmodule/Siri_for_ACL4SSR.sgmodule?raw=true " iRingo for Siri & Search") 
-    * Stash:
-      * 需要1.6.0(260)及以上版本
-      * 🆕:[Siri.stoverride](../blob/main/stoverride/Siri.stoverride?raw=true " iRingo for Siri & Search")
+      * 🆕针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri_for_ACL4SSR.sgmodule](../blob/main/sgmodule/Siri_for_ACL4SSR.sgmodule?raw=true " iRingo for Siri & Search")
+  * Stash:
+    * 需要1.6.2(309)及以上版本
+    * `覆写`链接: [Siri.stoverride](../blob/main/stoverride/Siri.stoverride?raw=true " iRingo for Siri & Search")
 ### V1.5版
   * 已归档，不再更新
   * V1.5版，用脚本(Script)功能自动自动修改「来自APPLE的内容\来自APPLE的建议\Siri建议」的地区与语言设置为`设置`-`通用`-`语言与地区`相同设置的语言及地区（中国大陆地区无此服务，所以默认修改为台湾地区）。
