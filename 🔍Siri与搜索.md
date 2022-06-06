@@ -100,7 +100,8 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
     * `插件`链接: [Siri.plugin](../blob/main/plugin/Siri.plugin?raw=true " iRingo for Siri & Search")
   * Quantumult X:
     * 需要1.0.29(656)及以上版本
-    * 🆕点击一键安装: [Siri.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%0A%20%20%20%20%22rewrite_remote%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%2C%20tag%3D%EF%A3%BF%20iRingo%20for%20Siri%20Search%22%0A%20%20%20%20%5D%0A%7D " iRingo for Siri & Search")
+    * 🆕点击一键安装(有bug，请复制以下链接到浏览器中打开): [Siri.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20Siri%20%26%20Search%22%5D%7D " iRingo for Siri & Search")
+    * 🆕点击一键安装(请复制此链接到浏览器中打开): quantumult-x:///add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20Siri%20%26%20Search%22%5D%7D
     * `重写`链接: [Siri.qxrewrite](../blob/main/qxrewrite/Siri.qxrewrite?raw=true " iRingo for Siri & Search")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [Siri.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/Siri.sgmodule " iRingo for Siri & Search")
