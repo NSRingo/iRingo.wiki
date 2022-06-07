@@ -49,8 +49,7 @@
     * 🆕点击一键安装: [TV.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/TV.plugin " iRingo for TV app") 
     * `插件`链接: [TV.plugin](../blob/main/plugin/TV.plugin?raw=true " iRingo for TV app")
   * Quantumult X:
-    * 🆕点击一键安装(有bug，请复制以下链接到浏览器中打开): [TV.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FTV.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20%EF%A3%BFTV%20app%22%5D%7D " iRingo for TV app")
-    * 🆕点击一键安装(请复制此链接到浏览器中打开): quantumult-x:///add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FTV.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20%EF%A3%BFTV%20app%22%5D%7D
+    * 🆕点击一键安装: [TV.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FTV.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20%EF%A3%BFTV%20app%22%5D%7D " iRingo for TV app")
     * `重写`链接: [TV.qxrewrite](../blob/main/qxrewrite/TV.qxrewrite?raw=true " iRingo for TV app")
   * Surge (Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [TV.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/TV.sgmodule " iRingo for TV app")
