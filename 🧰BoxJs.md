@@ -6,7 +6,7 @@
     * 🆕点击一键安装: [boxjs.rewrite.loon.plugin](https://api.boxjs.app/loon-install "BoxJs") 
     * `插件`链接: [boxjs.rewrite.loon.plugin](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin "BoxJs")
   * Quantumult X: 
-    * 🆕点击一键安装(Shadowrocket): [boxjs.rewrite.quanx.conf](https://api.boxjs.app/quanx-install "BoxJs")
+    * 🆕点击一键安装: [boxjs.rewrite.quanx.conf](https://api.boxjs.app/quanx-install "BoxJs")
     * `重写`链接: [boxjs.rewrite.quanx.conf](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.quanx.conf "BoxJs")
   * Surge (Shadowrocket): 
     * 🆕点击一键安装(Shadowrocket): [boxjs.rewrite.surge.sgmodule](http://api.boxjs.app/shadowrocket-install "BoxJs")
