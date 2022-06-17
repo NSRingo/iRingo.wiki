@@ -35,7 +35,7 @@
   * 新闻小组件内容由`Siri建议`服务`api*.smoot.apple.com`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕新版Siri_Suggestions.*`中修复
 
 ## 安装链接
-### 🆕V3版
+### 🆕V2版
   * Loon:
     * `插件`内置代理规则
     * 🆕点击一键安装: [News.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/News.plugin " iRingo for News") 
