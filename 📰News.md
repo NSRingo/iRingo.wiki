@@ -67,21 +67,21 @@
 ### V1版
   * 已归档，不再更新
   * Loon:
-    * 预置策略组的模块:[Apple_News.plugin](../blob/main/plugin/Apple_News.plugin?raw=true " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
+    * 预置策略组的模块:[Apple_News.plugin](../blob/main/Archive/plugin/Apple_News.plugin?raw=true " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
   * Quantumult X:
-    * 不含规则集的模块:[Apple_News.qxrewrite](../blob/main/qxrewrite/Apple_News.qxrewrite?raw=true " Unlock Apple News 🇺🇸US")
-      * 规则集:[Apple_News_for_Quantumult_X.list](../blob/main/RuleSet/Apple_News_for_Quantumult_X.list?raw=true "Apple_News") (需要自行添加至`设置`-`分流`-`引用`并设置`策略偏好`)
+    * 不含规则集的模块:[Apple_News.qxrewrite](../blob/main/Archive/qxrewrite/Apple_News.qxrewrite?raw=true " Unlock Apple News 🇺🇸US")
+      * 规则集:[Apple_News_for_Quantumult_X.list](../blob/main/Archive/ruleset/Apple_News_for_Quantumult_X.list?raw=true "Apple_News") (需要自行添加至`设置`-`分流`-`引用`并设置`策略偏好`)
   * Surge (Shadowrocket):
-    * 不含规则集的模块:[Apple_News.sgmodule](../blob/main/sgmodule/Apple_News.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 域名集:[Apple_News.list](../blob/main/RuleSet/Apple_News.list?raw=true "Apple_News")
+    * 不含规则集的模块:[Apple_News.sgmodule](../blob/main/Archive/sgmodule/Apple_News.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 域名集:[Apple_News.list](../blob/main/Archive/ruleset/Apple_News.list?raw=true "Apple_News")
     * 预置策略组的模块:
-      * 针对策略组为`PROXY`的模块:[Apple_News_for_Uppercase_PROXY.sgmodule](../blob/main/sgmodule/Apple_News_for_Uppercase_PROXY.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`Proxy`的模块:[Apple_News_for_Proxy.sgmodule](../blob/main/sgmodule/Apple_News_for_Proxy.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Apple_News_for_DivineEngine.sgmodule](../blob/main/sgmodule/Apple_News_for_DivineEngine.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`Apple`的模块:[Apple_News_for_Apple.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🍎Apple`的模块:[Apple_News_for_Apple_icon.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Apple_News_for_Apple_blank_icon.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple_blank_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`📡 Apple 地区限制`的模块(如:Surgio):[Apple_News_for_Surgio.sgmodule](../blob/main/sgmodule/Apple_News_for_Surgio.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Apple_News_for_ACL4SSR.sgmodule](../blob/main/sgmodule/Apple_News_for_ACL4SSR.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple_News.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../blob/main/sgmodule/Apple_News_for_US_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`PROXY`的模块:[Apple_News_for_Uppercase_PROXY.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Uppercase_PROXY.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`Proxy`的模块:[Apple_News_for_Proxy.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Proxy.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Apple_News_for_DivineEngine.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_DivineEngine.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`Apple`的模块:[Apple_News_for_Apple.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Apple.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`🍎Apple`的模块:[Apple_News_for_Apple_icon.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Apple_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Apple_News_for_Apple_blank_icon.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Apple_blank_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`📡 Apple 地区限制`的模块(如:Surgio):[Apple_News_for_Surgio.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Surgio.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Apple_News_for_ACL4SSR.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_ACL4SSR.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Apple_News.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+      * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_US_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
