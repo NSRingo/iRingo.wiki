@@ -35,6 +35,37 @@
   * 新闻小组件内容由`Siri建议`服务`api*.smoot.apple.com`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕新版Siri_Suggestions.*`中修复
 
 ## 安装链接
+### 🆕V3版
+  * Loon:
+    * `插件`内置代理规则
+    * 🆕点击一键安装: [News.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/News.plugin " iRingo for News") 
+    * `插件`链接: [News.plugin](../blob/main/plugin/News.plugin?raw=true " iRingo for News")
+  * Quantumult X:
+    * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
+      * 规则集:[News.Quantumult_X.list](../blob/main/RuleSet/News.Quantumult_X.list?raw=true "News Quantumult_X list") 
+    * 🆕点击一键安装: [News.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FNews.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20%EF%A3%BFNews%22%5D%7D " iRingo for News")
+    * `重写`链接: [News.qxrewrite](../blob/main/qxrewrite/News.qxrewrite?raw=true " iRingo for News")
+  * Surge(Shadowrocket):
+    * 🆕点击一键安装(Shadowrocket): [News.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo for News")
+    * `模块`链接(不含`规则集`): [News.sgmodule](../blob/main/sgmodule/News.sgmodule?raw=true " iRingo for News")
+      * 域名集:[News.list](../blob/main/RuleSet/News.list?raw=true "News")
+    * 内置`策略组`的模块:
+      * 内置策略组为`PROXY`的模块:[News.Uppercase_PROXY.sgmodule](../blob/main/sgmodule/News.Uppercase_PROXY.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`Proxy`的模块:[News.Proxy.sgmodule](../blob/main/sgmodule/News.Proxy.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`🌑Proxy`的模块(如:DivineEngine):[News.DivineEngine.sgmodule](../blob/main/sgmodule/News.DivineEngine.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`Apple`的模块:[News.Apple.sgmodule](../blob/main/sgmodule/News.Apple.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`🍎Apple`的模块:[News.Apple_icon.sgmodule](../blob/main/sgmodule/News.Apple_icon.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`🍎 Apple`的模块(如:Surgio):[News.for_Apple_blank_icon.sgmodule](../blob/main/sgmodule/News.Apple_blank_icon.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`📡 Apple 地区限制`的模块(如:Surgio):[News.Surgio.sgmodule](../blob/main/sgmodule/News.Surgio.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[News.ACL4SSR.sgmodule](../blob/main/sgmodule/News.ACL4SSR.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`Apple News`的模块:[News.Apple_News.sgmodule](../blob/main/sgmodule/News.Apple_News.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`🇺🇸美国`的模块:[News.US_icon.sgmodule](../blob/main/sgmodule/News.US_icon.sgmodule?raw=true " iRingo for News")
+  * Stash:
+    * `覆写`内置代理规则
+    * `覆写`链接: [News.stoverride](../blob/main/stoverride/News.stoverride?raw=true " iRingo for News")
+
+### V1版
+  * 已归档，不再更新
   * Loon:
     * 预置策略组的模块:[Apple_News.plugin](../blob/main/plugin/Apple_News.plugin?raw=true " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
   * Quantumult X:
@@ -50,7 +81,7 @@
       * 针对策略组为`Apple`的模块:[Apple_News_for_Apple.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`🍎Apple`的模块:[Apple_News_for_Apple_icon.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Apple_News_for_Apple_blank_icon.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple_blank_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`📡 Apple 地区限制`的模块(如:Surgio):[iCloud_Private_Relay_Gateway_for_Surgio.sgmodule](../blob/main/sgmodule/iCloud_Private_Relay_Gateway_for_Surgio.sgmodule?raw=true " Enable iCloud Private Relay on gateway")
+      * 针对策略组为`📡 Apple 地区限制`的模块(如:Surgio):[Apple_News_for_Surgio.sgmodule](../blob/main/sgmodule/Apple_News_for_Surgio.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Apple_News_for_ACL4SSR.sgmodule](../blob/main/sgmodule/Apple_News_for_ACL4SSR.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../blob/main/sgmodule/Apple_News_for_Apple_News.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../blob/main/sgmodule/Apple_News_for_US_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
