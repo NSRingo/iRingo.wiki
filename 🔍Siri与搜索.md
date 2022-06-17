@@ -13,8 +13,8 @@
   3. 开启`✈️飞行模式`
   4. 重新打开一次`地图`应用
   5. 此时应在`Loon`的`仪表`-`最近请求`或`Surge`的`工具`-`最近请求`或`Quantumult X`的`网络活动`中观察到:
-     1. `基于网络的地区检测`的`gspe1-ssl.ls.apple.com`链接
-     2. 激活`Siri建议`的`api.smoot.apple.com/bag`链接
+     1. `基于网络的地区检测`的`https://gspe1-ssl.ls.apple.com/pep/gcc`链接
+     2. 获取`Siri建议`配置的`https://api.smoot.apple.com/bag`或`https://api.smoot.apple.cn/bag`链接
   6. 执行一次Spotlight搜索，测试「来自APPLE的内容\来自APPLE的建议\Siri建议」是否正常工作
   7. 关闭`✈️飞行模式`
   8. 关闭`📍定位服务`模块
