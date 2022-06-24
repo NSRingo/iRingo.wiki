@@ -101,3 +101,10 @@
       * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Apple_News_for_ACL4SSR.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_ACL4SSR.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Apple_News.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_US_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
+
+## 更新日志
+  * v2.0.0
+    * 功能更新
+      1. 
+    * 优化与修复
+      1. 
