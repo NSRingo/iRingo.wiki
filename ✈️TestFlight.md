@@ -25,3 +25,27 @@
     * `模块`链接: [TestFlight.sgmodule](../blob/main/sgmodule/TestFlight.sgmodule?raw=true " iRingo for TestFlight")
   * Stash:
     * `覆写`链接: [TestFlight.stoverride](../blob/main/stoverride/TestFlight.stoverride?raw=true " iRingo for TestFlight")
+
+## 更新日志
+  * First Released
+  * v1.3.10-request
+  * v1.0.8-response
+    * 功能更新
+      1. 自定义TestFlight登录商店地区
+      2. 多账户保存及切换（默认关闭）
+  * v1.3.0-request
+  * v1.0.0-response
+    * 功能更新
+      1. 暂时移除保存并替换iTunes Store Cookie
+      2. 增加保存和替换账户UUID和重放验证信息
+  * v1.2.1-request
+    * 功能更新
+      1. 支持自定义TestFlight安装app时商店地区
+    * 优化与修复
+      1. 增加日志输出
+  * v1.1.0-request
+    * 功能更新
+      1. 支持保存并替换iTunes Store Cookie
+  * v1.0.0-request
+    * 功能更新
+      1. 支持自定义TestFlight登录商店地区
