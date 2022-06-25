@@ -27,6 +27,10 @@
     * `覆写`链接: [TestFlight.stoverride](../blob/main/stoverride/TestFlight.stoverride?raw=true " iRingo for TestFlight")
 
 ## 更新日志
+  * v1.3.11-request
+  * v1.1.3-response
+    * 功能更新
+      1. 强制启用通用应用支持（测试中，默认开启，解除开发者对TF中app的iOS/iPadOS/macOS(AppleSilicon)平台限制）
   * First Released
   * v1.3.10-request
   * v1.0.8-response
