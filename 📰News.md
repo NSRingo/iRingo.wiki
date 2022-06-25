@@ -71,7 +71,7 @@
       * 内置策略组为`🌑Proxy`的模块(如:DivineEngine):[News.DivineEngine.sgmodule](../blob/main/sgmodule/News.DivineEngine.sgmodule?raw=true " iRingo for News")
       * 内置策略组为`Apple`的模块:[News.Apple.sgmodule](../blob/main/sgmodule/News.Apple.sgmodule?raw=true " iRingo for News")
       * 内置策略组为`🍎Apple`的模块:[News.Apple_icon.sgmodule](../blob/main/sgmodule/News.Apple_icon.sgmodule?raw=true " iRingo for News")
-      * 内置策略组为`🍎 Apple`的模块(如:Surgio):[News.for_Apple_blank_icon.sgmodule](../blob/main/sgmodule/News.Apple_blank_icon.sgmodule?raw=true " iRingo for News")
+      * 内置策略组为`🍎 Apple`的模块(如:Surgio):[News.Apple_blank_icon.sgmodule](../blob/main/sgmodule/News.Apple_blank_icon.sgmodule?raw=true " iRingo for News")
       * 内置策略组为`📡 Apple 地区限制`的模块(如:Surgio):[News.Surgio.sgmodule](../blob/main/sgmodule/News.Surgio.sgmodule?raw=true " iRingo for News")
       * 内置策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[News.ACL4SSR.sgmodule](../blob/main/sgmodule/News.ACL4SSR.sgmodule?raw=true " iRingo for News")
       * 内置策略组为`Apple News`的模块:[News.Apple_News.sgmodule](../blob/main/sgmodule/News.Apple_News.sgmodule?raw=true " iRingo for News")
