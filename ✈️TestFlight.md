@@ -28,6 +28,10 @@
     * `覆写`链接: [TestFlight.stoverride](../blob/main/stoverride/TestFlight.stoverride?raw=true " iRingo for TestFlight")
 
 ## 更新日志
+  * v1.3.12-request
+  * v1.1.4-response
+    * 优化与修复
+      1. 增加TF邮件邀请链接(invite)支持
   * v1.3.11-request
   * v1.1.3-response
     * 功能更新
