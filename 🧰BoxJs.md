@@ -1,5 +1,5 @@
   * ‘’’
-⚠️注意：BoxJs仅用于可视化配置，请搭配模块/插件/覆写使用
+内容
 ‘’’
 # 使用说明
   * [BoxJs官方说明文档](https://chavyleung.gitbook.io/boxjs/)
