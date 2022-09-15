@@ -1,8 +1,9 @@
 ## 简介
-  * 保持模块启用，即可强制使用特定地区的「TestFlight」。
+  * 全面自定义「TestFlight」。
 
   * 注:
     * 
+
 ## 使用说明
 ### 🆕V1版
 * 🚧施工中
@@ -28,10 +29,17 @@
     * `覆写`链接: [TestFlight.stoverride](../blob/main/stoverride/TestFlight.stoverride?raw=true " iRingo for TestFlight")
 
 ## 更新日志
+  * v1.4.6-request
+  * v1.2.3-response
+    * 优化与修复
+      1. 增加兑换邀请链接(ru)支持
+      2. 增加消息推送链接(messages)支持
+      3. 分离headers与data缓存路径
+      4. 兼容HTTP/2与HTTP/1.1
   * v1.3.12-request
   * v1.1.4-response
     * 优化与修复
-      1. 增加TF邮件邀请链接(invite)支持
+      1. 增加邮件邀请链接(invite)支持
   * v1.3.11-request
   * v1.1.3-response
     * 功能更新
