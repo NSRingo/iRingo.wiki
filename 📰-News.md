@@ -1,12 +1,12 @@
-## 简介
+# 简介
   * 保持模块启用，即可正常使用「News」并自定义部分设置与参数。
 
   * 注:
     * 需要同时启用[`📍定位服务`](./📍-定位服务)模块配合使用。
     * 加载「News」内容需`gateway.icloud.com`走`🇺🇸美国`代理线路（已包含在“预置策略组的模块”中）。
 
-## 使用说明
-### 🆕V2版
+# 使用说明
+## 🆕V2版
   * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
   1. 启用[`📍定位服务`](./📍-定位服务) + [`📰News`](./📰-News)两个模块
   2. 根据您所使用的代理APP不同，指定相关分流策略为`🇺🇸美国`（或其他`News`可用地区）代理线路，无分流配置的可以`全局模式`并采用`🇺🇸美国`代理线路
@@ -22,7 +22,7 @@
   * 注:
     * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
 
-### V1版
+## V1版
   * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
   1. 启用`修改地区检测为🇺🇸US` + `修改Apple Maps为🇨🇳CN` + `修改Apple News为🇺🇸US`三个模块
   2. 指定相关代理线路为🇺🇸美国或其他可用地区,或者`全局模式`
@@ -38,7 +38,7 @@
   * 注:
     * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
 
-## 解锁状态说明
+# 解锁状态说明
 |  锁定状态  | 解锁成功 | 解锁失效 | 
 | :---: | :---: | :---: |
 | 未通过地区检测  | 已成功通过地区检测 | 通过检测后，再次触发检测时未通过检测  |
@@ -46,12 +46,12 @@
 |<p> Apple News isn't supported in your current region. </p>|<p> **Feed Unavailable**  <br> There may be a problem with the sever or network. Plase try again later. </p>|<p> **Feed Unavailable** <br> Apple News isn't supported in your current region. </p>|
 |![🔒锁定状态截图](../blob/main/ScreenShots/Apple%20News%20-%20Locked%20-%20iOS.jpeg?raw=true "Apple News - Locked - iOS")|![🔓解锁成功截图](../blob/main/ScreenShots/Apple%20News%20-%20Unlock%20Success%20-%20iOS.jpeg?raw=true "Apple News - Unlock Success - iOS")|![🔒解锁失效截图](../blob/main/ScreenShots/Apple%20News%20-%20Unlock%20Invalid%20-%20iOS.jpeg?raw=true "Apple News - Unlock Invalid - iOS")|
 
-## 关于新闻小组件
+# 关于新闻小组件
   * 新闻小组件`parsecd/1.0 ({Device}; {Version} {Build}) News/1`没有地区限制，可以任意区域环境下使用
   * 新闻小组件内容由`Siri建议`服务`api*.smoot.apple.com`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕新版Siri_Suggestions.*`中修复
 
-## 安装链接
-### 🆕V2版
+# 安装链接
+## 🆕V2版
   * Loon:
     * `插件`内置代理规则
     * 🆕点击一键安装: [News.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/News.plugin " iRingo for News") 
@@ -80,7 +80,7 @@
     * `覆写`内置代理规则
     * `覆写`链接: [News.stoverride](../blob/main/stoverride/News.stoverride?raw=true " iRingo for News")
 
-### V1版
+## V1版
   * 已归档，不再更新
   * Loon:
     * 预置策略组的模块:[Apple_News.plugin](../blob/main/Archive/plugin/Apple_News.plugin?raw=true " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
@@ -102,7 +102,7 @@
       * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_Apple_News.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
       * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../blob/main/Archive/sgmodule/Apple_News_for_US_icon.sgmodule?raw=true " Unlock Apple News 🇺🇸US")
 
-## 更新日志
+# 更新日志
   * v2.0.0
     * 功能更新
       1. 
