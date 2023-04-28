@@ -129,7 +129,7 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
     * Loon:
       * 1.5版:[Siri_Suggestions.plugin](../raw/main/Archive/plugin/Siri_Suggestions.plugin " Enable Siri Suggestions")
     * Quantumult X:
-      * 1.5版:[Siri_Suggestions.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions.qxrewrite" Enable Siri Suggestions")
+      * 1.5版:[Siri_Suggestions.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions.qxrewrite " Enable Siri Suggestions")
     * Surge (Shadowrocket):
       * 适用于iOS/iPadOS,不含macOS规则集的模块:
       * 1.5版:[Siri_Suggestions.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions.sgmodule " Enable Siri Suggestions")
