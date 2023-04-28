@@ -97,56 +97,56 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
   * Loon:
     * 需要2.1.18(377)及以上版本
     * `插件`内置代理规则
-    * 🆕点击一键安装: [Siri.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/Siri.plugin " iRingo for Siri & Search") 
-    * `插件`链接: [Siri.plugin](../blob/main/plugin/Siri.plugin?raw=true " iRingo for Siri & Search")
+    * 🆕点击一键安装: [Siri.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/VirgilClyne/iRingo/raw/main/plugin/Siri.plugin " iRingo: 🔍 Siri & Search") 
+    * `插件`链接: [Siri.plugin](../raw/main/plugin/Siri.plugin " iRingo: 🔍 Siri & Search")
   * Quantumult X:
     * 需要1.0.29(656)及以上版本
     * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
-    * 🆕点击一键安装: [Siri.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20Siri%20%26%20Search%22%5D%7D " iRingo for Siri & Search")
-    * `重写`链接: [Siri.qxrewrite](../blob/main/qxrewrite/Siri.qxrewrite?raw=true " iRingo for Siri & Search")
-        * macOS用`规则集`:[Look_Up.Wikipedia.list](../blob/main/RuleSet/Look_Up.Wikipedia.list?raw=true "Wikipedia for Look Up")
+    * 🆕点击一键安装: [Siri.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20Siri%20%26%20Search%22%5D%7D " iRingo: 🔍 Siri & Search")
+    * `重写`链接: [Siri.qxrewrite](../raw/main/qxrewrite/Siri.qxrewrite " iRingo: 🔍 Siri & Search")
+        * macOS用`规则集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
   * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [Siri.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/Siri.sgmodule " iRingo for Siri & Search")
-    * `模块`链接: [Siri.sgmodule](../blob/main/sgmodule/Siri.sgmodule?raw=true " iRingo for Siri & Search")
-        * macOS用`域名集`:[Look_Up.Wikipedia.list](../blob/main/RuleSet/Look_Up.Wikipedia.list?raw=true "Wikipedia for Look Up")
+    * 🆕点击一键安装(Shadowrocket): [Siri.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
+    * `模块`链接: [Siri.sgmodule](../raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
+        * macOS用`域名集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
     * macOS/iOS通用模块:
-      * 内置策略组为`PROXY`的模块:[Siri.Uppercase_PROXY.sgmodule](../blob/main/sgmodule/Siri.Uppercase_PROXY.sgmodule?raw=true " iRingo for Siri & Search")
-      * 内置策略组为`Proxy`的模块:[Siri.Proxy.sgmodule](../blob/main/sgmodule/Siri.Proxy.sgmodule?raw=true " iRingo for Siri & Search") 
-      * 内置策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri.DivineEngine.sgmodule](../blob/main/sgmodule/Siri.DivineEngine.sgmodule?raw=true " iRingo for Siri & Search") 
-      * 内置策略组为`Apple`的模块:[Siri.Apple.sgmodule](../blob/main/sgmodule/Siri.Apple.sgmodule?raw=true " iRingo for Siri & Search") 
-      * 内置策略组为`🍎Apple`的模块:[Siri.Apple_icon.sgmodule](../blob/main/sgmodule/Siri.Apple_icon.sgmodule?raw=true " iRingo for Siri & Search")
-      * 内置策略组为`🍎 Apple`的模块(如:Surgio):[Siri.Surgio.sgmodule](../blob/main/sgmodule/Siri.Surgio.sgmodule?raw=true " iRingo for Siri & Search")
-      * 内置策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri.ACL4SSR.sgmodule](../blob/main/sgmodule/Siri.ACL4SSR.sgmodule?raw=true " iRingo for Siri & Search")
+      * 内置策略组为`PROXY`的模块:[Siri.Uppercase_PROXY.sgmodule](../raw/main/sgmodule/Siri.Uppercase_PROXY.sgmodule " iRingo: 🔍 Siri & Search")
+      * 内置策略组为`Proxy`的模块:[Siri.Proxy.sgmodule](../raw/main/sgmodule/Siri.Proxy.sgmodule " iRingo: 🔍 Siri & Search") 
+      * 内置策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri.DivineEngine.sgmodule](../raw/main/sgmodule/Siri.DivineEngine.sgmodule " iRingo: 🔍 Siri & Search") 
+      * 内置策略组为`Apple`的模块:[Siri.Apple.sgmodule](../raw/main/sgmodule/Siri.Apple.sgmodule " iRingo: 🔍 Siri & Search") 
+      * 内置策略组为`🍎Apple`的模块:[Siri.Apple_icon.sgmodule](../raw/main/sgmodule/Siri.Apple_icon.sgmodule " iRingo: 🔍 Siri & Search")
+      * 内置策略组为`🍎 Apple`的模块(如:Surgio):[Siri.Surgio.sgmodule](../raw/main/sgmodule/Siri.Surgio.sgmodule " iRingo: 🔍 Siri & Search")
+      * 内置策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri.ACL4SSR.sgmodule](../raw/main/sgmodule/Siri.ACL4SSR.sgmodule " iRingo: 🔍 Siri & Search")
   * Stash:
     * 需要1.6.2(309)及以上版本
     * `覆写`内置代理规则
-    * `覆写`链接: [Siri.stoverride](../blob/main/stoverride/Siri.stoverride?raw=true " iRingo for Siri & Search")
+    * `覆写`链接: [Siri.stoverride](../raw/main/stoverride/Siri.stoverride " iRingo: 🔍 Siri & Search")
 ### V1.5版
   * 已归档，不再更新
   * V1.5版，用脚本(Script)功能自动自动修改「来自APPLE的内容\来自APPLE的建议\Siri建议」的地区与语言设置为`设置`-`通用`-`语言与地区`相同设置的语言及地区（中国大陆地区无此服务，所以默认修改为台湾地区）。
     * Loon:
-      * 1.5版:[Siri_Suggestions.plugin](../blob/main/Archive/plugin/Siri_Suggestions.plugin?raw=true " Enable Siri Suggestions")
+      * 1.5版:[Siri_Suggestions.plugin](../raw/main/Archive/plugin/Siri_Suggestions.plugin " Enable Siri Suggestions")
     * Quantumult X:
-      * 1.5版:[Siri_Suggestions.qxrewrite](../blob/main/Archive/qxrewrite/Siri_Suggestions.qxrewrite?raw=true " Enable Siri Suggestions")
+      * 1.5版:[Siri_Suggestions.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions.qxrewrite" Enable Siri Suggestions")
     * Surge (Shadowrocket):
       * 适用于iOS/iPadOS,不含macOS规则集的模块:
-      * 1.5版:[Siri_Suggestions.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions.sgmodule?raw=true " Enable Siri Suggestions")
-        * macOS用域名集:[Wikipedia_for_Look_Up.list](./RuleSet/Wikipedia_for_Look_Up.list?raw=true "Wikipedia for Look Up")
+      * 1.5版:[Siri_Suggestions.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions.sgmodule " Enable Siri Suggestions")
+        * macOS用域名集:[Wikipedia_for_Look_Up.list](../raw/main/RuleSet/Wikipedia_for_Look_Up.list "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
       * macOS/iOS通用模块:
-      * 针对策略组为`PROXY`的模块:[Siri_Suggestions_for_Uppercase_PROXY.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_for_Uppercase_PROXY.sgmodule?raw=true " Enable Siri Suggestions")
-      * 针对策略组为`Proxy`的模块:[Siri_Suggestions_for_Proxy.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_for_Proxy.sgmodule?raw=true " Enable Siri Suggestions") 
-      * 针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri_Suggestions_for_DivineEngine.sgmodule](../blob/main/Archive/sgmodule/archive/Siri_Suggestions_for_DivineEngine.sgmodule?raw=true " Enable Siri Suggestions") 
-      * 针对策略组为`Apple`的模块:[Siri_Suggestions_for_Apple.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_for_Apple.sgmodule?raw=true " Enable Siri Suggestions") 
-      * 针对策略组为`🍎Apple`的模块:[Siri_Suggestions_for_Apple_icon.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_for_Apple_icon.sgmodule?raw=true " Enable Siri Suggestions")
-      * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Siri_Suggestions_for_Surgio.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_for_Surgio.sgmodule?raw=true " Enable Siri Suggestions")
-      * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri_Suggestions_for_ACL4SSR.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_for_ACL4SSR.sgmodule?raw=true " Enable Siri Suggestions") 
+      * 针对策略组为`PROXY`的模块:[Siri_Suggestions_for_Uppercase_PROXY.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Uppercase_PROXY.sgmodule " Enable Siri Suggestions")
+      * 针对策略组为`Proxy`的模块:[Siri_Suggestions_for_Proxy.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Proxy.sgmodule " Enable Siri Suggestions") 
+      * 针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri_Suggestions_for_DivineEngine.sgmodule](../raw/main/Archive/sgmodule/archive/Siri_Suggestions_for_DivineEngine.sgmodule " Enable Siri Suggestions") 
+      * 针对策略组为`Apple`的模块:[Siri_Suggestions_for_Apple.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Apple.sgmodule " Enable Siri Suggestions") 
+      * 针对策略组为`🍎Apple`的模块:[Siri_Suggestions_for_Apple_icon.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Apple_icon.sgmodule " Enable Siri Suggestions")
+      * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Siri_Suggestions_for_Surgio.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Surgio.sgmodule " Enable Siri Suggestions")
+      * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri_Suggestions_for_ACL4SSR.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_ACL4SSR.sgmodule " Enable Siri Suggestions") 
     * Stash:
-      * 1.5版:[Siri_Suggestions.stoverride](../blob/main/Archive/stoverride/Siri_Suggestions.stoverride?raw=true " Enable Siri Suggestions")
+      * 1.5版:[Siri_Suggestions.stoverride](../raw/main/Archive/stoverride/Siri_Suggestions.stoverride " Enable Siri Suggestions")
     * Clash:
-      * 规则组:[Wikipedia_for_Look_Up.yaml](../blob/main/RuleSet/Wikipedia_for_Look_Up.yaml?raw=true "Wikipedia for Look Up")
+      * 规则组:[Wikipedia_for_Look_Up.yaml](../raw/main/RuleSet/Wikipedia_for_Look_Up.yaml "Wikipedia for Look Up")
       * 此规则组只作用于启用macOS的`词典`和维基百科搜索集成(此功能独立于Siri建议，所以可由Clash激活)。
 ### V1版
   * 已归档，不再更新
