@@ -46,16 +46,16 @@
 ## 安装链接
 ### 🆕V2版
   * Loon:
-    * 🆕点击一键安装: [TV.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/TV.plugin " iRingo for TV app") 
-    * `插件`链接: [TV.plugin](../blob/main/plugin/TV.plugin?raw=true " iRingo for TV app")
+    * 🆕点击一键安装: [TV.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/VirgilClyne/iRingo/raw/main/plugin/TV.plugin " iRingo: 📺 TV") 
+    * `插件`链接: [TV.plugin](../raw/main/plugin/TV.plugin " iRingo: 📺 TV")
   * Quantumult X:
-    * 🆕点击一键安装: [TV.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FTV.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20%EF%A3%BFTV%20app%22%5D%7D " iRingo for TV app")
-    * `重写`链接: [TV.qxrewrite](../blob/main/qxrewrite/TV.qxrewrite?raw=true " iRingo for TV app")
+    * 🆕点击一键安装: [TV.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fqxrewrite%2FTV.qxrewrite%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%EF%A3%BFTV%20app%22%5D%7D " iRingo: 📺 TV")
+    * `重写`链接: [TV.qxrewrite](../raw/main/qxrewrite/TV.qxrewrite " iRingo: 📺 TV")
   * Surge (Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [TV.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/TV.sgmodule " iRingo for TV app")
-    * `模块`链接: [TV.sgmodule](../blob/main/sgmodule/TV.sgmodule?raw=true " iRingo for TV app")
+    * 🆕点击一键安装(Shadowrocket): [TV.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/TV.sgmodule " iRingo: 📺 TV")
+    * `模块`链接: [TV.sgmodule](../raw/main/sgmodule/TV.sgmodule?raw=true " iRingo: 📺 TV")
   * Stash:
-    * `覆写`链接: [TV.stoverride](../blob/main/stoverride/TV.stoverride?raw=true " iRingo for TV app")
+    * `覆写`链接: [TV.stoverride](../raw/main/stoverride/TV.stoverride " iRingo: 📺 TV")
 
 ### V1版
   * 已归档，不再更新
@@ -70,6 +70,10 @@
     * [Apple_TV.stoverride](../blob/main/Archive/stoverride/Apple_TV.stoverride?raw=true " Enable Apple TV app")
 
 ## 更新日志
+  * v3.0.0
+    * 优化与修复
+      1. 重构代码，修复bug
+
   * v2.1.0-request
     * 优化与修复
       1. 优化域名匹配方法，精简逻辑和代码量
