@@ -102,7 +102,7 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
   * Quantumult X:
     * 需要1.0.29(656)及以上版本
     * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
-    * 🆕点击一键安装: [Siri.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20Siri%20%26%20Search%22%5D%7D " iRingo: 🔍 Siri & Search")
+    * 🆕点击一键安装: [Siri.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fqxrewrite%2FSiri.qxrewrite%2Ctag%3D%EF%A3%BF%20iRingo%3A%20Siri%20%26%20Search%22%5D%7D " iRingo: 🔍 Siri & Search")
     * `重写`链接: [Siri.qxrewrite](../raw/main/qxrewrite/Siri.qxrewrite " iRingo: 🔍 Siri & Search")
         * macOS用`规则集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
