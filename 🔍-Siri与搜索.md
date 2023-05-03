@@ -196,20 +196,16 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
       2. 修复argument配置方法
       3. 更新数据库(DataBase)格式
       3. 更新脚本结束($done)方式
-
   * v2.1.2
     * 优化与修复
       1. 修复「国家或地区代码」的“自动”选项在某些地区设置下不生效的问题
-
   * v2.1.1
     * 优化与修复
       1. 增加兼容方案，Quantumult X商店版现在可以使用
-
   * v2.1.0
     * 优化与修复
       1. 更新环境设置(setENV)功能
       2. 修复Surge的argument配置方法
-
   * v2.0.0
     * 更新功能
       1. 新增BoxJs面板支持，可以精确控制Siri功能
