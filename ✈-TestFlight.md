@@ -5,28 +5,28 @@
     * 
 
 ## 使用说明
-### 🆕V1版
+### 🆕V3版
 * 🚧施工中
 
 ## 功能列表
-### 🆕V1版
+### 🆕V3版
   * 自定义TestFlight登录商店地区
   * 多账户保存及切换（默认关闭，需要在[🧰 BoxJs](./🧰-BoxJs)中保存和切换账号信息）
   * 强制启用通用应用支持（测试中，默认开启，解除开发者对TF中app的iOS/iPadOS/macOS(AppleSilicon)平台限制）
 
 ## 安装链接
-### 🆕V1版
+### 🆕V3版
   * Loon:
-    * 🆕点击一键安装: [TestFlight.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/TestFlight.plugin " iRingo for TestFlight") 
-    * `插件`链接: [TestFlight.plugin](../blob/main/plugin/TestFlight.plugin?raw=true " iRingo for TestFlight")
+    * 🆕点击一键安装: [TestFlight.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/VirgilClyne/iRingo/raw/main/plugin/TestFlight.plugin " iRingo: ✈ TestFlight") 
+    * `插件`链接: [TestFlight.plugin](../raw/main/plugin/TestFlight.plugin " iRingo: ✈ TestFlight")
   * Quantumult X:
-    * 🆕点击一键安装: [TestFlight.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fqxrewrite%2FTestFlight.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%A3%BF%20iRingo%20for%20TestFlight%22%5D%7D " iRingo for TestFlight")
-    * `重写`链接: [TestFlight.qxrewrite](../blob/main/qxrewrite/TestFlight.qxrewrite?raw=true " iRingo for TestFlight")
+    * 🆕点击一键安装: [TestFlight.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fqxrewrite%2FTestFlight.qxrewrite%2Ctag%3D%EF%A3%BF%20iRingos%3A%20TestFlight%22%5D%7D " iRingo: ✈ TestFlight")
+    * `重写`链接: [TestFlight.qxrewrite](../raw/main/qxrewrite/TestFlight.qxrewrite " iRingo: ✈ TestFlight")
   * Surge (Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [TestFlight.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/TestFlight.sgmodule " iRingo for TestFlight")
-    * `模块`链接: [TestFlight.sgmodule](../blob/main/sgmodule/TestFlight.sgmodule?raw=true " iRingo for TestFlight")
+    * 🆕点击一键安装(Shadowrocket): [TestFlight.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/TestFlight.sgmodule " iRingo: ✈ TestFlight")
+    * `模块`链接: [TestFlight.sgmodule](../raw/main/sgmodule/TestFlight.sgmodule " iRingo: ✈ TestFlight")
   * Stash:
-    * `覆写`链接: [TestFlight.stoverride](../blob/main/stoverride/TestFlight.stoverride?raw=true " iRingo for TestFlight")
+    * `覆写`链接: [TestFlight.stoverride](../raw/main/stoverride/TestFlight.stoverride " iRingo: ✈ TestFlight")
 
 ## 更新日志
   * v3.0.0
