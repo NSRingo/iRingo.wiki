@@ -29,6 +29,10 @@
     * `覆写`链接: [TestFlight.stoverride](../blob/main/stoverride/TestFlight.stoverride?raw=true " iRingo for TestFlight")
 
 ## 更新日志
+  * v3.0.0
+    * 优化与修复
+      1. 重构
+      2. 修复Bug
   * v1.4.6-request
   * v1.2.3-response
     * 优化与修复
