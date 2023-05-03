@@ -92,8 +92,8 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
 
 ## 安装链接
 
-### 🆕V2版
-  * V2版，支持通过BoxJs面板控制具体功能，并且开启更多地区限制性功能，随数据挖掘工作进展，未来会增加更多功能
+### 🆕V3版
+  * V3版，支持通过BoxJs面板控制具体功能，并且开启更多地区限制性功能，随数据挖掘工作进展，未来会增加更多功能
   * Loon:
     * 需要2.1.18(377)及以上版本
     * `插件`内置代理规则
@@ -123,6 +123,7 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
     * 需要1.6.2(309)及以上版本
     * `覆写`内置代理规则
     * `覆写`链接: [Siri.stoverride](../raw/main/stoverride/Siri.stoverride " iRingo: 🔍 Siri & Search")
+
 ### V1.5版
   * 已归档，不再更新
   * V1.5版，用脚本(Script)功能自动自动修改「来自APPLE的内容\来自APPLE的建议\Siri建议」的地区与语言设置为`设置`-`通用`-`语言与地区`相同设置的语言及地区（中国大陆地区无此服务，所以默认修改为台湾地区）。
@@ -148,6 +149,7 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
     * Clash:
       * 规则组:[Wikipedia_for_Look_Up.yaml](../raw/main/RuleSet/Wikipedia_for_Look_Up.yaml "Wikipedia for Look Up")
       * 此规则组只作用于启用macOS的`词典`和维基百科搜索集成(此功能独立于Siri建议，所以可由Clash激活)。
+
 ### V1版
   * 已归档，不再更新
   * V1版，用重写(Rewrite)功能修改为固定地区
@@ -190,6 +192,10 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
 |api-chi|芝加哥|未知|
 
 ## 更新日志
+  * v3.0.0
+    * 优化与修复
+      1. 重构代码
+      2. 修复bug
   * v2.1.5
     * 优化与修复
       1. 更新环境设置(setENV)功能，增加配置文件和缓存读取方法
