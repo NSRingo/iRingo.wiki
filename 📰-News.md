@@ -61,7 +61,7 @@
   * Quantumult X:
     * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
       * 规则集:[News.snippet](../raw/main/RuleSet/News.snippet "News") 
-    * 🆕点击一键安装: [News.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FVirgilClyne%2FiRingo%2Fmain%2Fsnippet%2FNews.snippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%EF%A3%BFNews%22%5D%7D " iRingo: 📰 News")
+    * 🆕点击一键安装: [News.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fsnippet%2FNews.snippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%EF%A3%BFNews%22%5D%7D " iRingo: 📰 News")
     * `重写`链接: [News.snippet](../raw/main/snippet/News.snippet " iRingo: 📰 News")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [News.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
