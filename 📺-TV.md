@@ -53,21 +53,21 @@
     * `重写`链接: [TV.snippet](../raw/main/snippet/TV.snippet " iRingo: 📺 TV")
   * Surge (Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [TV.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/TV.sgmodule " iRingo: 📺 TV")
-    * `模块`链接: [TV.sgmodule](../raw/main/sgmodule/TV.sgmodule?raw=true " iRingo: 📺 TV")
+    * `模块`链接: [TV.sgmodule](../raw/main/sgmodule/TV.sgmodule " iRingo: 📺 TV")
   * Stash:
     * `覆写`链接: [TV.stoverride](../raw/main/stoverride/TV.stoverride " iRingo: 📺 TV")
 
 ### V1版
   * 已归档，不再更新
   * Loon:
-    * [Apple_TV.plugin](../blob/main/Archive/plugin/Apple_TV.plugin?raw=true " Enable Apple TV app") 
+    * [Apple_TV.plugin](../raw/main/Archive/plugin/Apple_TV.plugin " Enable Apple TV app") 
   * Quantumult X:
-    * [Apple_TV.qxrewrite](../blob/main/Archive/qxrewrite/Apple_TV.qxrewrite?raw=true " Enable Apple TV app")
+    * [Apple_TV.qxrewrite](../raw/main/Archive/qxrewrite/Apple_TV.qxrewrite " Enable Apple TV app")
   * Surge (Shadowrocket):
-    * 语言为简体中文(zh-Hans):[Apple_TV.sgmodule](../blob/main/Archive/sgmodule/Apple_TV.sgmodule?raw=true " Enable Apple TV app")
-    * 语言为英语(EN):[Apple_TV_EN.sgmodule](../blob/main/Archive/sgmodule/Apple_TV_EN.sgmodule?raw=true " Enable Apple TV app")
+    * 语言为简体中文(zh-Hans):[Apple_TV.sgmodule](../raw/main/Archive/sgmodule/Apple_TV.sgmodule " Enable Apple TV app")
+    * 语言为英语(EN):[Apple_TV_EN.sgmodule](../raw/main/Archive/sgmodule/Apple_TV_EN.sgmodule " Enable Apple TV app")
   * Stash:
-    * [Apple_TV.stoverride](../blob/main/Archive/stoverride/Apple_TV.stoverride?raw=true " Enable Apple TV app")
+    * [Apple_TV.stoverride](../raw/main/Archive/stoverride/Apple_TV.stoverride " Enable Apple TV app")
 
 ## 更新日志
   * v3.0.0
