@@ -154,19 +154,19 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
   * 已归档，不再更新
   * V1版，用重写(Rewrite)功能修改为固定地区
     * Loon:
-      * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.plugin](../blob/main/Archive/plugin/Siri_Suggestions_TW.plugin?raw=true " Enable Siri Suggestions 🇹🇼TW")
-      * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.plugin](../blob/main/Archive/plugin/Siri_Suggestions_JP.plugin?raw=true " Enable Siri Suggestions 🇯🇵JP")
-      * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.plugin](../blob/main/Archive/plugin/Siri_Suggestions_US.plugin?raw=true " Enable Siri Suggestions 🇺🇸US")
+      * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.plugin](../raw/main/Archive/plugin/Siri_Suggestions_TW.plugin " Enable Siri Suggestions 🇹🇼TW")
+      * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.plugin](../raw/main/Archive/plugin/Siri_Suggestions_JP.plugin " Enable Siri Suggestions 🇯🇵JP")
+      * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.plugin](../raw/main/Archive/plugin/Siri_Suggestions_US.plugin " Enable Siri Suggestions 🇺🇸US")
     * Quantumult X:
-      * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.qxrewrite](../blob/main/Archive/qxrewrite/Siri_Suggestions_TW.qxrewrite?raw=true " Enable Siri Suggestions 🇹🇼TW") (Author:@edgexyz)
-      * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.qxrewrite](../blob/main/Archive/qxrewrite/Siri_Suggestions_JP.qxrewrite?raw=true " Enable Siri Suggestions 🇯🇵JP")
-      * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.qxrewrite](../blob/main/Archive/qxrewrite/Siri_Suggestions_US.qxrewrite?raw=true " Enable Siri Suggestions 🇺🇸US") (Author:@edgexyz)
+      * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_TW.qxrewrite " Enable Siri Suggestions 🇹🇼TW") (Author:@edgexyz)
+      * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_JP.qxrewrite " Enable Siri Suggestions 🇯🇵JP")
+      * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_US.qxrewrite " Enable Siri Suggestions 🇺🇸US") (Author:@edgexyz)
     * Surge (Shadowrocket):
       * 适用于iOS/iPadOS,不含macOS规则集的模块:
-      * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_TW.sgmodule?raw=true " Enable Siri Suggestions 🇹🇼TW")
-      * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_JP.sgmodule?raw=true " Enable Siri Suggestions 🇯🇵JP")
-      * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.sgmodule](../blob/main/Archive/sgmodule/Siri_Suggestions_US.sgmodule?raw=true " Enable Siri Suggestions 🇺🇸US")
-        * macOS用域名集:[Wikipedia_for_Look_Up.list](../blob/main/RuleSet/Wikipedia_for_Look_Up.list?raw=true "Wikipedia for Look Up")
+      * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_TW.sgmodule " Enable Siri Suggestions 🇹🇼TW")
+      * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_JP.sgmodule " Enable Siri Suggestions 🇯🇵JP")
+      * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_US.sgmodule " Enable Siri Suggestions 🇺🇸US")
+        * macOS用域名集:[Wikipedia_for_Look_Up.list](../raw/main/RuleSet/Wikipedia_for_Look_Up.list "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
 
 ## 已知「Siri建议」服务器列表
