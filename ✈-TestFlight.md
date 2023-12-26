@@ -26,6 +26,7 @@
     * 🆕点击一键安装(Shadowrocket): [TestFlight.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/TestFlight.sgmodule " iRingo: ✈ TestFlight")
     * `模块`链接: [TestFlight.sgmodule](../raw/main/sgmodule/TestFlight.sgmodule " iRingo: ✈ TestFlight")
   * Stash:
+    * 🆕点击一键安装: [TestFlight.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride /TestFlight.stoverride " iRingo: ✈ TestFlight")
     * `覆写`链接: [TestFlight.stoverride](../raw/main/stoverride/TestFlight.stoverride " iRingo: ✈ TestFlight")
 
 ## 更新日志
