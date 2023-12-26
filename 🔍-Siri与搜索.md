@@ -122,6 +122,7 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
   * Stash:
     * 需要1.6.2(309)及以上版本
     * `覆写`内置代理规则
+    * 🆕点击一键安装: [Siri.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride /Siri.stoverride " iRingo: 🔍 Siri & Search")
     * `覆写`链接: [Siri.stoverride](../raw/main/stoverride/Siri.stoverride " iRingo: 🔍 Siri & Search")
 
 ### V1.5版
