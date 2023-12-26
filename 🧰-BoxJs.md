@@ -16,7 +16,7 @@
     * `模块`链接: [boxjs.rewrite.surge.sgmodule](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.surge.sgmodule "🧰 BoxJs")
   * Stash:
     * 🆕点击一键安装: [boxjs.rewrite.stash.stoverride](https://link.stash.ws/install-override/github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "🧰 BoxJs")
-   * `覆写`链接: [boxjs.rewrite.stash.stoverride](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "🧰 BoxJs")
+    * `覆写`链接: [boxjs.rewrite.stash.stoverride](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "🧰 BoxJs")
 
 # 订阅链接
   * 方法一: 🆕点击一键订阅(推荐，安装BoxJs后点击)
