@@ -80,6 +80,7 @@
       * 内置策略组为`🇺🇸美国`的模块:[News.US_icon.sgmodule](../raw/main/sgmodule/News.US_icon.sgmodule " iRingo: 📰 News")
   * Stash:
     * `覆写`内置代理规则
+    * 🆕点击一键安装: [News.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride /News.stoverride " iRingo: 📰 News")
     * `覆写`链接: [News.stoverride](../raw/main/stoverride/News.stoverride " iRingo: 📰 News")
 
 ## V1版
