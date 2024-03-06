@@ -53,6 +53,7 @@
     * `重写`链接: [TV.snippet](../raw/main/snippet/TV.snippet " iRingo: 📺 TV")
   * Surge (Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [TV.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/TV.sgmodule " iRingo: 📺 TV")
+    * 🆕点击一键安装(Surge): [TV.sgmodule](https://api.boxjs.app/surge-install?url=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/TV.sgmodule " iRingo: 📺 TV")
     * `模块`链接: [TV.sgmodule](../raw/main/sgmodule/TV.sgmodule " iRingo: 📺 TV")
   * Stash:
     * 🆕点击一键安装: [TV.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride/TV.stoverride " iRingo: 📺 TV")
