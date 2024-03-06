@@ -65,6 +65,7 @@
     * `重写`链接: [News.snippet](../raw/main/snippet/News.snippet " iRingo: 📰 News")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [News.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
+    * 🆕点击一键安装(Surge): [News.sgmodule](https://api.boxjs.app/surge-install?url=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
     * `模块`链接(不含`规则集`): [News.sgmodule](../raw/main/sgmodule/News.sgmodule " iRingo: 📰 News")
       * 域名集:[News.list](../raw/main/RuleSet/News.list "News")
     * 内置`策略组`的模块:
