@@ -10,7 +10,7 @@
     1. 打开`TV app`(`TV`或`视频`)
     2. 点击右上角头像
     3. 点击`退出登录`
-    4. 重新输入`Apple ID`与`密码`登入（🇨🇳CN地区账号无效）
+    4. 重新输入`Apple ID`与`密码`登入
     5. 此时应在`Surge`的`最近请求`或`Quantumult X`的`网络活动`中观察到:
       1. `TV app`的`https://uts-api.itunes.apple.com/uts/v3/configitions`链接
     6. 查看`TV app`的`立即观看`页面是否有`儿童`一个二级入口(iOS/iPadOS)
