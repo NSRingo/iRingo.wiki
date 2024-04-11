@@ -108,21 +108,13 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
     * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
 * Surge:
   * 🆕点击一键安装: [Siri.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
-  * `模块`链接: [Siri.sgmodule](../raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
-      * macOS用`域名集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
-      * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
-  * macOS/iOS通用模块:
-    * 可自定义内置策略组的模块:[Siri.macOS.sgmodule](../raw/main/sgmodule/Siri.macOS.sgmodule " iRingo: 🔍 Siri & Search")
+  * iOS 专用`模块`链接: [Siri.sgmodule](../raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
+  * macOS 专用`模块`链接:[Siri.macOS.sgmodule](../raw/main/sgmodule/Siri.macOS.sgmodule " iRingo: 🔍 Siri & Search")
       * 可通过`模块`的`编辑参数…`功能自定义内置策略组名称
       * 默认策略组名为`🌑Proxy`
       * 需要5.9.0及以上版本
-    * 内置策略组为`PROXY`的模块:[Siri.Uppercase_PROXY.sgmodule](../raw/main/sgmodule/Siri.Uppercase_PROXY.sgmodule " iRingo: 🔍 Siri & Search")
-    * 内置策略组为`Proxy`的模块:[Siri.Proxy.sgmodule](../raw/main/sgmodule/Siri.Proxy.sgmodule " iRingo: 🔍 Siri & Search") 
-    * 内置策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri.DivineEngine.sgmodule](../raw/main/sgmodule/Siri.DivineEngine.sgmodule " iRingo: 🔍 Siri & Search") 
-    * 内置策略组为`Apple`的模块:[Siri.Apple.sgmodule](../raw/main/sgmodule/Siri.Apple.sgmodule " iRingo: 🔍 Siri & Search") 
-    * 内置策略组为`🍎Apple`的模块:[Siri.Apple_icon.sgmodule](../raw/main/sgmodule/Siri.Apple_icon.sgmodule " iRingo: 🔍 Siri & Search")
-    * 内置策略组为`🍎 Apple`的模块(如:Surgio):[Siri.Surgio.sgmodule](../raw/main/sgmodule/Siri.Surgio.sgmodule " iRingo: 🔍 Siri & Search")
-    * 内置策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri.ACL4SSR.sgmodule](../raw/main/sgmodule/Siri.ACL4SSR.sgmodule " iRingo: 🔍 Siri & Search")
+      * 内置 macOS 用`域名集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
+        * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
 * Stash:
   * 需要1.6.2(309)及以上版本
   * `覆写`内置代理规则
