@@ -112,6 +112,10 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
       * macOS用`域名集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
       * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
   * macOS/iOS通用模块:
+    * 可自定义内置策略组的模块:[Siri.macOS.sgmodule](../raw/main/sgmodule/Siri.macOS.sgmodule " iRingo: 🔍 Siri & Search")
+      * 可通过`模块`的`编辑参数…`功能自定义内置策略组名称
+      * 默认策略组名为`🌑Proxy`
+      * 需要5.9.0及以上版本
     * 内置策略组为`PROXY`的模块:[Siri.Uppercase_PROXY.sgmodule](../raw/main/sgmodule/Siri.Uppercase_PROXY.sgmodule " iRingo: 🔍 Siri & Search")
     * 内置策略组为`Proxy`的模块:[Siri.Proxy.sgmodule](../raw/main/sgmodule/Siri.Proxy.sgmodule " iRingo: 🔍 Siri & Search") 
     * 内置策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri.DivineEngine.sgmodule](../raw/main/sgmodule/Siri.DivineEngine.sgmodule " iRingo: 🔍 Siri & Search") 
