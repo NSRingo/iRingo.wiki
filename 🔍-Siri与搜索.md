@@ -19,7 +19,7 @@
   6. 执行一次Spotlight搜索，测试「来自APPLE的内容\来自APPLE的建议\Siri建议」是否正常工作
   7. 关闭`✈️飞行模式`
   8. 关闭[`📍定位服务`](./📍-定位服务)模块
-    * 非必需步骤，取决于是否还需要激活其他 [📰 News](https://github.com/VirgilClyne/iRingo/wiki/%F0%9F%93%B0-%EF%A3%BFNews) 等功能
+    * 非必需步骤，取决于是否还需要激活 [📰 News](https://github.com/VirgilClyne/iRingo/wiki/%F0%9F%93%B0-%EF%A3%BFNews) 等功能
   9. 正常使用
   * 注:
     * 功能开启和变更，需要等待Siri搜索下一次获取下发配置文件时生效，等待时间1-12小时不等
@@ -107,9 +107,8 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
     * `重写`链接: [Siri.snippet](../raw/main/snippet/Siri.snippet " iRingo: 🔍 Siri & Search")
         * macOS用`规则集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
-  * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [Siri.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
-    * 🆕点击一键安装(Surge): [Siri.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
+  * Surge:
+    * 🆕点击一键安装: [Siri.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
     * `模块`链接: [Siri.sgmodule](../raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
         * macOS用`域名集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
         * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
@@ -126,6 +125,9 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
     * `覆写`内置代理规则
     * 🆕点击一键安装: [Siri.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride/Siri.stoverride " iRingo: 🔍 Siri & Search")
     * `覆写`链接: [Siri.stoverride](../raw/main/stoverride/Siri.stoverride " iRingo: 🔍 Siri & Search")
+  * Shadowrocket:
+    * 🆕点击一键安装(Shadowrocket): [Siri.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/VirgilClyne/iRingo/raw/main/modules/Siri.srmodule " iRingo: 🔍 Siri & Search")
+    * `模块`链接: [Siri.srmodule](../raw/main/modules/Siri.srmodule " iRingo: 🔍 Siri & Search")
 
 ### V1.5版
   * 已归档，不再更新
@@ -195,6 +197,9 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
 |api-chi|芝加哥|未知|
 
 ## 更新日志
+  * v3.1.0
+    * 优化与修复
+      1. 使用 Web API 的 URL 代替 NanoCat-Me 的 URL polyfill
   * v3.0.0
     * 优化与修复
       1. 重构代码
