@@ -205,7 +205,7 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
 # 更新日志
 * v3.1.0
   * 优化与修复
-    1. 使用 Web API 的 URL 代替 NanoCat-Me 的 URL polyfill
+    1. 移除 NanoCat-Me 的 URL polyfill, 改为Web API 的 URL 
 * v3.0.0
   * 优化与修复
     1. 重构代码
