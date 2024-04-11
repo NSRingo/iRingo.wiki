@@ -1,12 +1,12 @@
-## 简介
+# 简介
   * 保持模块启用,即可正常使用「来自APPLE的内容\来自APPLE的建议\Siri建议」  
 
   * 注:
     * 「询问Siri」(“Hey Siri.”)的搜索结果直接来源于`guzzoni.apple.com`,无法MitM改写请求
     * 「询问Siri」(“Hey Siri.”)的版本可被[`📍定位服务`](./📍-定位服务)模块修改切换至海外版
 
-## 使用说明
-### 标准（首次）激活流程
+# 使用说明
+## 标准（首次）激活流程
 * 如启用本模块后未立刻生效，可按照下列步骤激活「来自APPLE的内容\来自APPLE的建议\Siri建议」:
   * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
   1. 启用[`📍定位服务`](./📍-定位服务)模块（地区不可以设置为`🇨🇳CN`，可辅以`全局代理`确保稳定）
@@ -24,7 +24,7 @@
   * 注:
     * 功能开启和变更，需要等待Siri搜索下一次获取下发配置文件时生效，等待时间1-12小时不等
     * 开关机、切换国家地区设置、飞行模式全局触发定位监测有概率手动触发Siri配置下发检测（注意开启您VPN的“开机自启”等相关功能以便截取到配置下发链接，如错过配置下发只能等待下一次自动检测）
-### 其他激活/刷新配置文件方式
+## 其他激活/刷新配置文件方式
 * 不同地区的服务器提供的功能、搜索结果、建议有所不同，可通过下列手段刷新服务器
   * macOS上关闭再开启`系统偏好设置`-`聚焦`-`Siri建议`
   * iOS上关闭再开启`设置`-`Siri与搜索`-`来自APPLE的内容`和`来自APPLE的建议`
@@ -32,51 +32,51 @@
   * 等待约半小时，「Siri建议」会根据`基于网络的地区检测`结果向服务器`*.smoot.apple.com/bag`请求刷新区域设置与功能可用状态
   * 激活过程中修改[`📍定位服务`](./📍-定位服务)来模拟不同地区的`基于网络的地区检测`结果
 
-## 功能列表
-  * 在以下位置及功能中可用:
-    - [x] 聚焦搜索(Spotlight)
-    - [x] 查询(Look Up)
-    - [x] Safari浏览器(Safari)
-      - [x] 视觉搜索(Visual Look Up)
-      - [x] 智能历史记录
-    - [x] 地图(Apple Maps)
-    - [x] 新闻(Apple News)
-    - [ ] 询问Siri(Ask Siri)
-      - [x] 无SIM卡设备可被[`📍定位服务`](./📍-定位服务)模块修改切换至海外版(维基百科)
-      - [ ] SIM卡设备会因「MCC / MNC」检测回退至国内版(百度百科)
-    - [x] 照片
-      - [x] 视觉搜索(Visual Look Up)
-    - [x] 电话
-    - [x] 家庭
-    - [x] 日历
-    - [x] 提醒事项
-    - [x] 通讯录
-    - [x] 信息
-    - [x] 邮件
-  * 启用的功能:
-    - [x] 来自APPLE的内容(CONTENT FROM APPLE)
-    - [x] 来自APPLE的建议(SUGGESTIONS FROM APPLE)
-    - [x] Siri建议(Siri Suggestions)
-  * 已知可用的信息卡片:
-    - [x] 天气 (已在`🆕新版Siri_Suggestions.*`中修复，搜索关键词`城市名 天气`或`天气 城市名`，例如`天气 上海`，不是所有城市都有天气搜索结果)
-    - [x] Siri资料(Siri Knowledge)  截图:[macOS](../blob/main/ScreenShots/Siri%20Knowledge%20-%20Spotlight%20-%20macOS.png?raw=true "Siri Knowledge - Spotlight - macOS")
-    - [x] Siri建议的网站(Siri Suggested Websites)
-    - [x] 维基百科 (macOS端需要Surge启用“增强模式”)
-    - [ ] 地图 (当地图为中国区时不显示内容，有知道解决方法或成因的请联系我)
-    - [x] 体育  截图:[macOS](../blob/main/ScreenShots/Sports%20-%20Spotlight%20-%20macOS.png?raw=true "Sports - Spotlight - macOS") / [iOS](./ScreenShots/Sports%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Sports - Spotlight - iOS")
-    - [x] 股票  截图:[macOS](../blob/main/ScreenShots/Stock%20-%20Spotlight%20-%20macOS.png?raw=true "Stock - Spotlight - macOS")
-    - [x] 航班  截图:[macOS](../blob/main/ScreenShots/Flights%20-%20Spotlight%20-%20macOS.png?raw=true "Flights - Spotlight - macOS")
-    - [x] App Store\Mac App Store  截图:[macOS](../blob/main/ScreenShots/Mac%20App%20Store%20-%20Spotlight%20-%20macOS.png?raw=true "Mac App Store - Spotlight - macOS") / [iOS](../blob/main/ScreenShots/App%20Store%20-%20Spotlight%20-%20iOS.jpeg?raw=true "App Store - Spotlight - iOS")
-    - [x] 电影 & 电视节目
-      - [x] tv  截图:[macOS](../blob/main/ScreenShots/tv%20-%20Spotlight%20-%20macOS.png?raw=true "tv - Spotlight - macOS")
-      - [x] iTunes
-    - [x] 音乐
-      - [x] Apple Music  截图:[macOS](../blob/main/ScreenShots/Apple%20Music%20-%20Spotlight%20-%20macOS.png?raw=true "Apple Music - Spotlight - macOS") / [iOS](../blob/main/ScreenShots/Apple%20Music%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Apple Music - Spotlight - iOS")
-      - [x] iTunes
-    - [x] 新闻
-    - [ ] Twitter集成 (官方功能列表中有此功能，有知道解决方法或成因的请联系我)
+# 功能列表
+* 在以下位置及功能中可用:
+  - [x] 聚焦搜索(Spotlight)
+  - [x] 查询(Look Up)
+  - [x] Safari浏览器(Safari)
+    - [x] 视觉搜索(Visual Look Up)
+    - [x] 智能历史记录
+  - [x] 地图(Apple Maps)
+  - [x] 新闻(Apple News)
+  - [ ] 询问Siri(Ask Siri)
+    - [x] 无SIM卡设备可被[`📍定位服务`](./📍-定位服务)模块修改切换至海外版(维基百科)
+    - [ ] SIM卡设备会因「MCC / MNC」检测回退至国内版(百度百科)
+  - [x] 照片
+    - [x] 视觉搜索(Visual Look Up)
+  - [x] 电话
+  - [x] 家庭
+  - [x] 日历
+  - [x] 提醒事项
+  - [x] 通讯录
+  - [x] 信息
+  - [x] 邮件
+* 启用的功能:
+  - [x] 来自APPLE的内容(CONTENT FROM APPLE)
+  - [x] 来自APPLE的建议(SUGGESTIONS FROM APPLE)
+  - [x] Siri建议(Siri Suggestions)
+* 已知可用的信息卡片:
+  - [x] 天气 (已在`🆕新版Siri_Suggestions.*`中修复，搜索关键词`城市名 天气`或`天气 城市名`，例如`天气 上海`，不是所有城市都有天气搜索结果)
+  - [x] Siri资料(Siri Knowledge)  截图:[macOS](../blob/main/ScreenShots/Siri%20Knowledge%20-%20Spotlight%20-%20macOS.png?raw=true "Siri Knowledge - Spotlight - macOS")
+  - [x] Siri建议的网站(Siri Suggested Websites)
+  - [x] 维基百科 (macOS端需要Surge启用“增强模式”)
+  - [ ] 地图 (当地图为中国区时不显示内容，有知道解决方法或成因的请联系我)
+  - [x] 体育  截图:[macOS](../blob/main/ScreenShots/Sports%20-%20Spotlight%20-%20macOS.png?raw=true "Sports - Spotlight - macOS") / [iOS](./ScreenShots/Sports%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Sports - Spotlight - iOS")
+  - [x] 股票  截图:[macOS](../blob/main/ScreenShots/Stock%20-%20Spotlight%20-%20macOS.png?raw=true "Stock - Spotlight - macOS")
+  - [x] 航班  截图:[macOS](../blob/main/ScreenShots/Flights%20-%20Spotlight%20-%20macOS.png?raw=true "Flights - Spotlight - macOS")
+  - [x] App Store\Mac App Store  截图:[macOS](../blob/main/ScreenShots/Mac%20App%20Store%20-%20Spotlight%20-%20macOS.png?raw=true "Mac App Store - Spotlight - macOS") / [iOS](../blob/main/ScreenShots/App%20Store%20-%20Spotlight%20-%20iOS.jpeg?raw=true "App Store - Spotlight - iOS")
+  - [x] 电影 & 电视节目
+    - [x] tv  截图:[macOS](../blob/main/ScreenShots/tv%20-%20Spotlight%20-%20macOS.png?raw=true "tv - Spotlight - macOS")
+    - [x] iTunes
+  - [x] 音乐
+    - [x] Apple Music  截图:[macOS](../blob/main/ScreenShots/Apple%20Music%20-%20Spotlight%20-%20macOS.png?raw=true "Apple Music - Spotlight - macOS") / [iOS](../blob/main/ScreenShots/Apple%20Music%20-%20Spotlight%20-%20iOS.jpeg?raw=true "Apple Music - Spotlight - iOS")
+    - [x] iTunes
+  - [x] 新闻
+  - [ ] Twitter集成 (官方功能列表中有此功能，有知道解决方法或成因的请联系我)
 
-## 配置方法
+# 配置方法
   * 方法1: 直接使用
     * 默认开启所有功能，地区设置为🇹🇼TW台湾，语言自动跟随系统语言。
   * 方法2: 配合`BoxJs`及订阅使用
@@ -104,8 +104,8 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
   * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
   * 🆕点击一键安装: [Siri.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fsnippet%2FSiri.snippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20Siri%20%26%20Search%22%5D%7D " iRingo: 🔍 Siri & Search")
   * `重写`链接: [Siri.snippet](../raw/main/snippet/Siri.snippet " iRingo: 🔍 Siri & Search")
-      * macOS用`规则集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
-      * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
+    * macOS用`规则集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
+    * 此域名集只作用于macOS的`词典`和维基百科搜索集成，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
 * Surge:
   * 🆕点击一键安装: [Siri.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/VirgilClyne/iRingo/raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
   * `模块`链接: [Siri.sgmodule](../raw/main/sgmodule/Siri.sgmodule " iRingo: 🔍 Siri & Search")
@@ -129,19 +129,19 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
   * `模块`链接: [Siri.srmodule](../raw/main/modules/Siri.srmodule " iRingo: 🔍 Siri & Search")
 
 ## V1.5版
+* V1.5版，用脚本(Script)功能自动自动修改「来自APPLE的内容\来自APPLE的建议\Siri建议」的地区与语言设置为`设置`-`通用`-`语言与地区`相同设置的语言及地区（中国大陆地区无此服务，所以默认修改为台湾地区）。
 <details> <summary>已归档，不再更新</summary>
 
-* V1.5版，用脚本(Script)功能自动自动修改「来自APPLE的内容\来自APPLE的建议\Siri建议」的地区与语言设置为`设置`-`通用`-`语言与地区`相同设置的语言及地区（中国大陆地区无此服务，所以默认修改为台湾地区）。
-  * Loon:
-    * 1.5版:[Siri_Suggestions.plugin](../raw/main/Archive/plugin/Siri_Suggestions.plugin " Enable Siri Suggestions")
-  * Quantumult X:
-    * 1.5版:[Siri_Suggestions.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions.qxrewrite " Enable Siri Suggestions")
-  * Surge (Shadowrocket):
-    * 适用于iOS/iPadOS,不含macOS规则集的模块:
-    * 1.5版:[Siri_Suggestions.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions.sgmodule " Enable Siri Suggestions")
-      * macOS用域名集:[Wikipedia_for_Look_Up.list](../raw/main/RuleSet/Wikipedia_for_Look_Up.list "Wikipedia for Look Up")
-      * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
-    * macOS/iOS通用模块:
+* Loon:
+  * 1.5版:[Siri_Suggestions.plugin](../raw/main/Archive/plugin/Siri_Suggestions.plugin " Enable Siri Suggestions")
+* Quantumult X:
+  * 1.5版:[Siri_Suggestions.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions.qxrewrite " Enable Siri Suggestions")
+* Surge (Shadowrocket):
+  * 适用于iOS/iPadOS,不含macOS规则集的模块:
+  * 1.5版:[Siri_Suggestions.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions.sgmodule " Enable Siri Suggestions")
+    * macOS用域名集:[Wikipedia_for_Look_Up.list](../raw/main/RuleSet/Wikipedia_for_Look_Up.list "Wikipedia for Look Up")
+    * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
+  * macOS/iOS通用模块:
     * 针对策略组为`PROXY`的模块:[Siri_Suggestions_for_Uppercase_PROXY.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Uppercase_PROXY.sgmodule " Enable Siri Suggestions")
     * 针对策略组为`Proxy`的模块:[Siri_Suggestions_for_Proxy.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Proxy.sgmodule " Enable Siri Suggestions") 
     * 针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Siri_Suggestions_for_DivineEngine.sgmodule](../raw/main/Archive/sgmodule/archive/Siri_Suggestions_for_DivineEngine.sgmodule " Enable Siri Suggestions") 
@@ -149,31 +149,33 @@ Switch=true&CountryCode=TW&Domains=web,itunes,app_store,movies,restaurants,maps&
     * 针对策略组为`🍎Apple`的模块:[Siri_Suggestions_for_Apple_icon.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Apple_icon.sgmodule " Enable Siri Suggestions")
     * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Siri_Suggestions_for_Surgio.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_Surgio.sgmodule " Enable Siri Suggestions")
     * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Siri_Suggestions_for_ACL4SSR.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_for_ACL4SSR.sgmodule " Enable Siri Suggestions") 
-  * Stash:
-    * 1.5版:[Siri_Suggestions.stoverride](../raw/main/Archive/stoverride/Siri_Suggestions.stoverride " Enable Siri Suggestions")
-  * Clash:
-    * 规则组:[Wikipedia_for_Look_Up.yaml](../raw/main/RuleSet/Wikipedia_for_Look_Up.yaml "Wikipedia for Look Up")
-    * 此规则组只作用于启用macOS的`词典`和维基百科搜索集成(此功能独立于Siri建议，所以可由Clash激活)。
+* Stash:
+  * 1.5版:[Siri_Suggestions.stoverride](../raw/main/Archive/stoverride/Siri_Suggestions.stoverride " Enable Siri Suggestions")
+* Clash:
+  * 规则组:[Wikipedia_for_Look_Up.yaml](../raw/main/RuleSet/Wikipedia_for_Look_Up.yaml "Wikipedia for Look Up")
+  * 此规则组只作用于启用macOS的`词典`和维基百科搜索集成(此功能独立于Siri建议，所以可由Clash激活)。
 
-### V1版
+</details>
+
+## V1版
+* V1版，用重写(Rewrite)功能修改为固定地区
 <details> <summary>已归档，不再更新</summary>
 
-* V1版，用重写(Rewrite)功能修改为固定地区
-  * Loon:
-    * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.plugin](../raw/main/Archive/plugin/Siri_Suggestions_TW.plugin " Enable Siri Suggestions 🇹🇼TW")
-    * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.plugin](../raw/main/Archive/plugin/Siri_Suggestions_JP.plugin " Enable Siri Suggestions 🇯🇵JP")
-    * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.plugin](../raw/main/Archive/plugin/Siri_Suggestions_US.plugin " Enable Siri Suggestions 🇺🇸US")
-  * Quantumult X:
-    * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_TW.qxrewrite " Enable Siri Suggestions 🇹🇼TW") (Author:@edgexyz)
-    * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_JP.qxrewrite " Enable Siri Suggestions 🇯🇵JP")
-    * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_US.qxrewrite " Enable Siri Suggestions 🇺🇸US") (Author:@edgexyz)
-  * Surge (Shadowrocket):
-    * 适用于iOS/iPadOS,不含macOS规则集的模块:
-    * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_TW.sgmodule " Enable Siri Suggestions 🇹🇼TW")
-    * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_JP.sgmodule " Enable Siri Suggestions 🇯🇵JP")
-    * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_US.sgmodule " Enable Siri Suggestions 🇺🇸US")
-      * macOS用域名集:[Wikipedia_for_Look_Up.list](../raw/main/RuleSet/Wikipedia_for_Look_Up.list "Wikipedia for Look Up")
-      * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
+* Loon:
+  * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.plugin](../raw/main/Archive/plugin/Siri_Suggestions_TW.plugin " Enable Siri Suggestions 🇹🇼TW")
+  * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.plugin](../raw/main/Archive/plugin/Siri_Suggestions_JP.plugin " Enable Siri Suggestions 🇯🇵JP")
+  * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.plugin](../raw/main/Archive/plugin/Siri_Suggestions_US.plugin " Enable Siri Suggestions 🇺🇸US")
+* Quantumult X:
+  * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_TW.qxrewrite " Enable Siri Suggestions 🇹🇼TW") (Author:@edgexyz)
+  * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_JP.qxrewrite " Enable Siri Suggestions 🇯🇵JP")
+  * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.qxrewrite](../raw/main/Archive/qxrewrite/Siri_Suggestions_US.qxrewrite " Enable Siri Suggestions 🇺🇸US") (Author:@edgexyz)
+* Surge (Shadowrocket):
+  * 适用于iOS/iPadOS,不含macOS规则集的模块:
+  * 旧版，用重写修改地区为🇹🇼TW:[Siri_Suggestions_TW.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_TW.sgmodule " Enable Siri Suggestions 🇹🇼TW")
+  * 旧版，用重写修改地区为🇯🇵JP:[Siri_Suggestions_JP.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_JP.sgmodule " Enable Siri Suggestions 🇯🇵JP")
+  * 旧版，用重写修改地区为🇺🇸US:[Siri_Suggestions_US.sgmodule](../raw/main/Archive/sgmodule/Siri_Suggestions_US.sgmodule " Enable Siri Suggestions 🇺🇸US")
+    * macOS用域名集:[Wikipedia_for_Look_Up.list](../raw/main/RuleSet/Wikipedia_for_Look_Up.list "Wikipedia for Look Up")
+    * 此域名集只作用于macOS的`词典`和维基百科搜索集成，且需要开启Surge的`增强模式`，iOS/iPadOS不需要此域名集，运行于M1处理器的Mac设备上的Loon与Quantumult X可能有效。
 
 </details>
 
