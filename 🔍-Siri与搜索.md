@@ -115,10 +115,10 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
       * 需要5.9.0及以上版本
   * macOS 专用`模块`链接:[Siri.macOS.sgmodule](../raw/main/sgmodule/Siri.macOS.sgmodule " iRingo: 🔍 Siri & Search")
       * 需要5.5.0(2589)及以上版本
-      * 可通过`模块`的`编辑参数…`功能自定义内置策略组名称
-      * 默认策略组名为`🌑Proxy`
+      * 可通过`模块`的`编辑参数…`功能自定义内置`策略组`名称
+      * 默认`策略组`名为`🌑Proxy`
       * 内置 macOS 用`域名集`:[Look_Up.Wikipedia.list](../raw/main/RuleSet/Look_Up.Wikipedia.list "Wikipedia for Look Up")
-        * 此域名集只作用于macOS的`词典`的维基百科与`查询`的维基百科搜索集成
+        * 此`域名集`只作用于macOS的`词典`的维基百科与`查询`的维基百科搜索集成
       * 需要开启Surge的`增强模式`
 * Stash:
   * 需要1.6.2(309)及以上版本
