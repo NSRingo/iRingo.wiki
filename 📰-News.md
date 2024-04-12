@@ -85,28 +85,33 @@
     * `覆写`链接: [News.stoverride](../raw/main/stoverride/News.stoverride " iRingo: 📰 News")
 
 ## V1版
-  * 已归档，不再更新
-  * Loon:
-    * 预置策略组的模块:[Apple_News.plugin](../raw/main/Archive/plugin/Apple_News.plugin " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
-  * Quantumult X:
-    * 不含规则集的模块:[Apple_News.qxrewrite](../raw/main/Archive/qxrewrite/Apple_News.qxrewrite " Unlock Apple News 🇺🇸US")
-      * 规则集:[Apple_News_for_Quantumult_X.list](../raw/main/Archive/ruleset/Apple_News_for_Quantumult_X.list "Apple_News") (需要自行添加至`设置`-`分流`-`引用`并设置`策略偏好`)
-  * Surge (Shadowrocket):
-    * 不含规则集的模块:[Apple_News.sgmodule](../raw/main/Archive/sgmodule/Apple_News.sgmodule " Unlock Apple News 🇺🇸US")
-      * 域名集:[Apple_News.list](../raw/main/Archive/ruleset/Apple_News.list "Apple_News")
-    * 预置策略组的模块:
-      * 针对策略组为`PROXY`的模块:[Apple_News_for_Uppercase_PROXY.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Uppercase_PROXY.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`Proxy`的模块:[Apple_News_for_Proxy.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Proxy.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Apple_News_for_DivineEngine.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_DivineEngine.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`Apple`的模块:[Apple_News_for_Apple.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🍎Apple`的模块:[Apple_News_for_Apple_icon.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple_icon.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Apple_News_for_Apple_blank_icon.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple_blank_icon.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`📡 Apple 地区限制`的模块(如:Surgio):[Apple_News_for_Surgio.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Surgio.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Apple_News_for_ACL4SSR.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_ACL4SSR.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple_News.sgmodule " Unlock Apple News 🇺🇸US")
-      * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_US_icon.sgmodule " Unlock Apple News 🇺🇸US")
+<details> <summary>已归档，不再更新</summary>
+* Loon:
+  * 预置策略组的模块:[Apple_News.plugin](../raw/main/Archive/plugin/Apple_News.plugin " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
+* Quantumult X:
+  * 不含规则集的模块:[Apple_News.qxrewrite](../raw/main/Archive/qxrewrite/Apple_News.qxrewrite " Unlock Apple News 🇺🇸US")
+    * 规则集:[Apple_News_for_Quantumult_X.list](../raw/main/Archive/ruleset/Apple_News_for_Quantumult_X.list "Apple_News") (需要自行添加至`设置`-`分流`-`引用`并设置`策略偏好`)
+* Surge (Shadowrocket):
+  * 不含规则集的模块:[Apple_News.sgmodule](../raw/main/Archive/sgmodule/Apple_News.sgmodule " Unlock Apple News 🇺🇸US")
+    * 域名集:[Apple_News.list](../raw/main/Archive/ruleset/Apple_News.list "Apple_News")
+  * 预置策略组的模块:
+    * 针对策略组为`PROXY`的模块:[Apple_News_for_Uppercase_PROXY.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Uppercase_PROXY.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`Proxy`的模块:[Apple_News_for_Proxy.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Proxy.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`🌑Proxy`的模块(如:DivineEngine):[Apple_News_for_DivineEngine.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_DivineEngine.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`Apple`的模块:[Apple_News_for_Apple.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`🍎Apple`的模块:[Apple_News_for_Apple_icon.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple_icon.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`🍎 Apple`的模块(如:Surgio):[Apple_News_for_Apple_blank_icon.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple_blank_icon.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`📡 Apple 地区限制`的模块(如:Surgio):[Apple_News_for_Surgio.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Surgio.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Apple_News_for_ACL4SSR.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_ACL4SSR.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_Apple_News.sgmodule " Unlock Apple News 🇺🇸US")
+    * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../raw/main/Archive/sgmodule/Apple_News_for_US_icon.sgmodule " Unlock Apple News 🇺🇸US")
+
+</details>
 
 # 更新日志
+* v3.1.0
+  * 优化与修复
+    1. 移除 NanoCat-Me 的 URL polyfill, 改为 Web API 的 URL 
   * v2.0.0
     * 功能更新
       1. 
