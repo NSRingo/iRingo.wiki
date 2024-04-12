@@ -70,6 +70,7 @@
 * Surge:
   * 需要 iOS 5.9.0及以上版本
   * 需要 macOS 5.5.0(2589)及以上版本
+  * `模块`内置代理规则
   * 🆕点击一键安装: [News.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
   * `模块`链接: [News.sgmodule](../raw/main/sgmodule/News.sgmodule " iRingo: 📰 News")
     * 可通过`模块`的`编辑参数…`功能自定义内置`策略组`名称
