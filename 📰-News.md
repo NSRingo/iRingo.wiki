@@ -54,35 +54,28 @@
 
 # 安装链接
 ## 🆕V3版
-  * Loon:
-    * `插件`内置代理规则
-    * 🆕点击一键安装: [News.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/News.plugin " iRingo: 📰 News") 
-    * `插件`链接: [News.plugin](../raw/main/plugin/News.plugin " iRingo: 📰 News")
-  * Quantumult X:
-    * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
-      * 规则集:[News.snippet](../raw/main/RuleSet/News.snippet "News") 
-    * 🆕点击一键安装: [News.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fsnippet%2FNews.snippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%EF%A3%BFNews%22%5D%7D " iRingo: 📰 News")
-    * `重写`链接: [News.snippet](../raw/main/snippet/News.snippet " iRingo: 📰 News")
-  * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [News.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
-    * 🆕点击一键安装(Surge): [News.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
-    * `模块`链接(不含`规则集`): [News.sgmodule](../raw/main/sgmodule/News.sgmodule " iRingo: 📰 News")
-      * 域名集:[News.list](../raw/main/RuleSet/News.list "News")
-    * 内置`策略组`的模块:
-      * 内置策略组为`PROXY`的模块:[News.Uppercase_PROXY.sgmodule](../raw/main/sgmodule/News.Uppercase_PROXY.sgmodule " iRingo: 📰 News")
-      * 内置策略组为`Proxy`的模块:[News.Proxy.sgmodule](../raw/main/sgmodule/News.Proxy.sgmodule " iRingo: 📰 News")
-      * 内置策略组为`🌑Proxy`的模块(如:DivineEngine):[News.DivineEngine.sgmodule](../raw/main/sgmodule/News.DivineEngine.sgmodule " iRingo: 📰 News")
-      * 内置策略组为`Apple`的模块:[News.Apple.sgmodule](../raw/main/sgmodule/News.Apple.sgmodule?raw=true " iRingo: 📰 News")
-      * 内置策略组为`🍎Apple`的模块:[News.Apple_icon.sgmodule](../raw/main/sgmodule/News.Apple_icon.sgmodule " iRingo: 📰 News")
-      * 内置策略组为`🍎 Apple`的模块(如:Surgio):[News.Apple_blank_icon.sgmodule](../raw/main/sgmodule/News.Apple_blank_icon.sgmodule " iRingo: 📰 News")
-      * 内置策略组为`📡 Apple 地区限制`的模块(如:Surgio):[News.Surgio.sgmodule](../raw/main/sgmodule/News.Surgio.sgmodule " iRingo: 📰 News")
-      * 内置策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[News.ACL4SSR.sgmodule](../raw/main/sgmodule/News.ACL4SSR.sgmodule " iRingo: 📰 News")
-      * 内置策略组为`Apple News`的模块:[News.Apple_News.sgmodule](../raw/main/sgmodule/News.Apple_News.sgmodule " iRingo for News")
-      * 内置策略组为`🇺🇸美国`的模块:[News.US_icon.sgmodule](../raw/main/sgmodule/News.US_icon.sgmodule " iRingo: 📰 News")
-  * Stash:
-    * `覆写`内置代理规则
-    * 🆕点击一键安装: [News.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride/News.stoverride " iRingo: 📰 News")
-    * `覆写`链接: [News.stoverride](../raw/main/stoverride/News.stoverride " iRingo: 📰 News")
+* Loon:
+  * `插件`内置代理规则
+  * 🆕点击一键安装: [News.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/plugin/News.plugin " iRingo: 📰 News") 
+  * `插件`链接: [News.plugin](../raw/main/plugin/News.plugin " iRingo: 📰 News")
+* Quantumult X:
+  * 不含`规则集`，需要自行添加`规则集`至`设置`-`分流`-`引用`并设置`策略偏好`
+    * 规则集:[News.snippet](../raw/main/RuleSet/News.snippet "News") 
+  * 🆕点击一键安装: [News.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fsnippet%2FNews.snippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%EF%A3%BFNews%22%5D%7D " iRingo: 📰 News")
+  * `重写`链接: [News.snippet](../raw/main/snippet/News.snippet " iRingo: 📰 News")
+* Surge:
+  * 🆕点击一键安装: [News.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
+  * `模块`链接(不含`规则集`): [News.sgmodule](../raw/main/sgmodule/News.sgmodule " iRingo: 📰 News")
+    * 域名集:[News.list](../raw/main/RuleSet/News.list "News")
+  * 内置`策略组`的模块:
+    * 内置策略组为`🇺🇸美国`的模块:[News.US_icon.sgmodule](../raw/main/sgmodule/News.US_icon.sgmodule " iRingo: 📰 News")
+* Stash:
+  * `覆写`内置代理规则
+  * 🆕点击一键安装: [News.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride/News.stoverride " iRingo: 📰 News")
+  * `覆写`链接: [News.stoverride](../raw/main/stoverride/News.stoverride " iRingo: 📰 News")
+* Shadowrocket:
+  * 🆕点击一键安装: [News.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/modules/News.srmodule " iRingo: 📰 News")
+  * `模块`链接(不含`规则集`): [News.sgmodule](../raw/main/modules/News.srmodule " iRingo: 📰 News")
 
 ## V1版
 <details> <summary>已归档，不再更新</summary>
