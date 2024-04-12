@@ -79,6 +79,7 @@
 
 ## V1版
 <details> <summary>已归档，不再更新</summary>
+
 * Loon:
   * 预置策略组的模块:[Apple_News.plugin](../raw/main/Archive/plugin/Apple_News.plugin " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
 * Quantumult X:
