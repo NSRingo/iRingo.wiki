@@ -64,11 +64,13 @@
   * 🆕点击一键安装: [News.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FVirgilClyne%2FiRingo%2Fraw%2Fmain%2Fsnippet%2FNews.snippet%2Ctag%3D%EF%A3%BF%20iRingo%3A%20%EF%A3%BFNews%22%5D%7D " iRingo: 📰 News")
   * `重写`链接: [News.snippet](../raw/main/snippet/News.snippet " iRingo: 📰 News")
 * Surge:
+  * 需要 iOS 5.9.0及以上版本
+  * 需要 macOS 5.5.0(2589)及以上版本
   * 🆕点击一键安装: [News.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/sgmodule/News.sgmodule " iRingo: 📰 News")
-  * `模块`链接(不含`规则集`): [News.sgmodule](../raw/main/sgmodule/News.sgmodule " iRingo: 📰 News")
-    * 域名集:[News.list](../raw/main/RuleSet/News.list "News")
-  * 内置`策略组`的模块:
-    * 内置策略组为`🇺🇸美国`的模块:[News.US_icon.sgmodule](../raw/main/sgmodule/News.US_icon.sgmodule " iRingo: 📰 News")
+  * `模块`链接: [News.sgmodule](../raw/main/sgmodule/News.sgmodule " iRingo: 📰 News")
+    * 可通过`模块`的`编辑参数…`功能自定义内置`策略组`名称
+    * 默认`策略组`名为`🇺🇸美国`
+    * `域名集`:[News.list](../raw/main/RuleSet/News.list "News")
 * Stash:
   * `覆写`内置代理规则
   * 🆕点击一键安装: [News.stoverride](https://link.stash.ws/install-override/github.com/VirgilClyne/iRingo/raw/main/stoverride/News.stoverride " iRingo: 📰 News")
