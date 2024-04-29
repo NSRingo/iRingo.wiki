@@ -82,7 +82,7 @@
   * `覆写`链接: [News.stoverride](../raw/main/stoverride/News.stoverride " iRingo: 📰 News")
 * Shadowrocket:
   * 🆕点击一键安装: [News.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/VirgilClyne/iRingo/main/modules/News.srmodule " iRingo: 📰 News")
-  * `模块`链接(不含`规则集`): [News.sgmodule](../raw/main/modules/News.srmodule " iRingo: 📰 News")
+  * `模块`链接(不含`规则集`): [News.srmodule](../raw/main/modules/News.srmodule " iRingo: 📰 News")
 
 ## V1版
 <details> <summary>已归档，不再更新</summary>
