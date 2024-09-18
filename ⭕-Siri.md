@@ -21,7 +21,6 @@ Siri 区分「Siri 请求」和「Siri 建议」两部分
 
   * 注:
     * 「Siri 请求」的网络搜索结果直接来源于`guzzoni.smoot.apple.com`,可以通过 MitM 改写请求
-    * 「询问Siri」(“Ask Siri.”)的版本可被[`📍定位服务`](./📍-定位服务)模块修改切换至海外版
 
 ## 使用说明
 todo
