@@ -1,4 +1,26 @@
 ```
+⚠️注意
+Siri 区分「Siri 请求」和「Siri 建议」两部分
+注意鉴别需求与说明
+```
+
+
+# Siri 请求 (Siri Requests / Ask Siri)
+```
+⚠️最低支持
+ * iOS 18 beta (22A5282m)
+ * iPadOS 18 beta (22A5282m)
+ * macOS 15 beta (24A5264n)
+ * tvOS 18 beta (22J5290l)
+ * visionOS 2 beta (22N5252n)
+ * watchOS 11 beta (22R5284o)
+```
+
+todo
+
+
+# Siri 建议 (Siri Suggestions)
+```
 ⚠️从 iOS 17.6 开始，苹果已禁止修改「搜索 (聚焦)」中的「Siri建议」 ，此模块已终止更新
 ⚠️低于 iOS 17.6 仍可正常使用
 ```
