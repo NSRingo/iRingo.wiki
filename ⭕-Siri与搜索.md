@@ -1,30 +1,15 @@
 ```
 ⚠️注意
-Siri 区分「Siri 请求」和「Siri 建议」两部分
+Siri 区分「询问 Siri」和「Siri 建议」两部分
 注意鉴别需求与说明
 ```
 
 
-# Siri 请求 (Siri Requests / Ask Siri)
+# 询问 Siri (Ask Siri)
 ```
-⚠️最低支持
- * iOS 18 beta (22A5282m)
- * iPadOS 18 beta (22A5282m)
- * macOS 15 beta (24A5264n)
- * tvOS 18 beta (22J5290l)
- * visionOS 2 beta (22N5252n)
- * watchOS 11 beta (22R5284o)
+⚠️ 
+「询问 Siri」的网络请求使用`guzzoni.apple.com`,不可以通过 MitM 改写请求
 ```
-
-## 简介
-  * 保持模块启用,即可将「Siri 请求」改为国际版
-
-  * 注:
-    * 「Siri 请求」的网络搜索结果直接来源于`guzzoni.smoot.apple.com`,可以通过 MitM 改写请求
-
-## 使用说明
-todo
-
 
 # Siri 建议 (Siri Suggestions)
 ```
