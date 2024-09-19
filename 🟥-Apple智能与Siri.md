@@ -5,7 +5,7 @@ Siri 区分「Siri 请求」和「Siri 建议」两部分
 ```
 
 
-# Siri 请求 (Siri Requests / Ask Siri)
+# Siri 请求 (Siri Requests)
 ```
 ⚠️最低支持
  * iOS 18 beta (22A5282m)
