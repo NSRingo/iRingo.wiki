@@ -124,10 +124,10 @@ Switch=true&CountryCode=TW&Domains="web,itunes,app_store,movies,restaurants,maps
   * 需要2.1.18(377)及以上版本
   * `插件`内置代理规则
   * iOS 专用：
-    * 🆕点击一键安装: [Siri.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/VirgilClyne/iRingo/raw/main/plugin/Siri.plugin " iRingo: 🔍 Siri & Search") 
+    * 🆕点击一键安装: [Siri.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/VirgilClyne/iRingo/raw/main/plugin/Siri.plugin " iRingo: ⭕ Siri & Search") 
     * `插件`链接: [Siri.plugin](../raw/main/plugin/Siri.plugin " iRingo: ⭕ Siri & Search")
   * macOS 专用：
-    * 🆕点击一键安装: [Siri.macOS.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/VirgilClyne/iRingo/raw/main/plugin/Siri.macOS.plugin " iRingo: 🔍 Siri & Spotlight") 
+    * 🆕点击一键安装: [Siri.macOS.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/VirgilClyne/iRingo/raw/main/plugin/Siri.macOS.plugin " iRingo: ⭕ Siri & Spotlight") 
     * `插件`链接: [Siri.macOS.plugin](../raw/main/plugin/Siri.macOS.plugin " iRingo: ⭕ Siri & Spotlight")
 * Quantumult X:
   * 需要1.0.29(656)及以上版本
